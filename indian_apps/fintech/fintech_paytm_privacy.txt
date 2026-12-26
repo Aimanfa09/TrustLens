@@ -1,0 +1,467 @@
+SOURCE: https://paytm.com/company/privacy-policy
+COLLECTED: 2026-12-09
+
+Recharge & Bills
+
+Mobile Recharge
+Electricity bill
+DTH recharge
+Municipal bill
+Water bill
+Gas & Cylinder
+Loan EMI
+Insurance Premium
+Challan
+
+Ticket Booking
+
+Flight Tickets
+Train Tickets
+Bus Tickets
+
+Payments & Services
+
+PaymentsBill Payments & Recharges
+Send Money to Anyone
+Online Payments
+In-store Payments
+
+Loans & Credit cardsCredit cards
+Personal Loan
+Credit report
+Loan against gold
+Loan against Mutual Funds
+Paytm Postpaid
+
+WealthStocks
+Mutual Funds
+F&O
+Pension (NPS)
+IPO
+ETF
+Paytm Gold
+
+Paytm for Business
+
+Become a Merchant
+Online PaymentsPayment Gateway
+Payment Links
+UPI Payments
+Subscriptions
+Settlements
+
+Offline PaymentsPaytm QR
+Soundbox™
+All-in-One POS
+
+Business SoftwarePi by Paytm
+POS Billing Software
+Paytm for Business App
+Advertising on Paytm
+Business Khata
+
+Business LendingMerchant Loan
+Business Loan
+
+Insurance
+For Developers - API
+
+Company
+
+About
+Investor Relations
+SustainabilityESG Profile
+Sustainability at Paytm
+
+Blog
+Latest News
+Contact Us
+Customer care
+Career
+CSRCSR Policy
+CSR Committee
+Projects: FY 2022-23
+Projects: FY 2023-24
+Projects: FY 2024-25
+Projects: FY 2025-26
+Projects: FY 2026-27
+Paytm Foundation
+
+Terms & Conditions
+
+Download App
+Sign In
+
+ About usCSRBlogContact UsTerms & ConditionsSustainabilityESG ProfileSustainability at Paytm
+Latest News
+
+Terms & Conditions
+One97 Communications LimitedSelect Company
+
+TERMS & CONDITIONS
+GRIEVANCE
+PRIVACY
+LOAN PRODUCT- PRIVACY POLICY & T&C
+ANTI BRIBERY AND ANTI CORRUPTION POLICY
+UPI
+
+We at One 97 Communications Limited (hereinafter collectively referred to as “Paytm”, “we”, “us”, “our”) respect the confidentiality and integrity of your Personal Data (Def: “personal data” means any data about an individual who is identifiable by or in relation to such data). At Paytm we are committed to ensure that your Personal Data is processed in a clear and transparent manner, as set out herein.
+Paytm strongly recommends that you read this Privacy Statement thoroughly so that you are familiar with its privacy practices involving your Personal Data while using its products or services.
+
+Our Privacy Promise
+We promise:
+To keep your Personal Data safe and private.
+To empower you to manage and review your marketing choices.
+Not to sell your Personal Data to any third party.
+To let you access, correct, and delete your Personal Data, subject only to the limits set out in this Policy.
+To respond to your privacy requests and complaints promptly and within the time limits set by law.
+
+1. WHAT ASPECTS DOES THE PRIVACY STATEMENT COVER?
+This Privacy Statement shall apply uniformly to Paytm's desktop website, mobile WAP site and mobile applications. This Privacy Statement outlines how One 97 Communications Limited ("Paytm") collects, uses, shares, retains, transfers and stores your Personal Data, and the choices and rights you have.
+By using our products or services, you agree to this Privacy Statement and provide your free, specific, informed, unambiguous and unconditional consent to the practices described in this Privacy Statement. Paytm collects your Personal Data only to the extent necessary for providing the product or service you request, in the manner prescribed in this Privacy Statement, and in accordance with applicable laws.
+However, if you choose not to provide mandatory Personal Data, or you withdraw your consent to its processing, we may be unable to provide you with the relevant product or services.
+
+2. WHAT ARE THE GOVERNING LAWS AND JURISDICTION?
+Our commitment to safeguarding your privacy has been outlined in this Privacy Statement, which shall be governed by the Information Technology Act, 2000, and other applicable laws of India, subject to the exclusive jurisdiction of Courts of New Delhi. Further, this Privacy Statement has been made in line with the compliance requirements under ISO 27001.
+
+3. WHAT PERSONAL DATA DOES PAYTM COLLECT?
+Paytm collects and processes your Personal Data when you use our products, services or Platform, or otherwise interact with us in the course of our relationship. We collect Personal Data directly from you, when you access or use the Paytm application, and from third-party sources, including identity verification service providers, credit information companies and other authorised service providers, as permitted under applicable law. Such Personal Data is collected to the extent relevant and necessary for providing the services requested by you, facilitating transactions, offering products and services, including those offered in partnership with third parties. The categories of Personal Data we collect include, but are not limited to, the following:
+Contact Details — Name, mobile number, residential address, date of birth, documents such as identity card, passport details, Aadhaar details, PAN, Voter ID, driving license, education details.
+Transaction and Financial Details — Transaction history, payment details and financial details, such as income, expenses, and/ or credit history needed as part of availing some of our products/ services.
+Audio and Visuals — Images of documents or photos required to avail any of our products/ services and voice recordings of your conversations with our customer care agent(s) to address your queries and/ or grievances.
+Employment Details — Occupation, designation, employment history, salary and/or benefits, as part of our record retention.
+Signature — Specimen signature(s) for processing of your instructions received by us through our various payment and delivery channels.
+Surveys — Opinions provided by you to us by way of feedback or responses to surveys.
+Mobile Device Information — Information obtained from your mobile device by way of using the Paytm application, like device location, communication information including phone number, SIM Serial Number, contacts and call logs, device information (including storage, model, IMEI, Network Carrier information), transactional and promotional SMS/app notifications.
+Information Collected Through In-App Functionalities:Access to your mobile camera device for the functioning of many in-app functionalities for recording video including, but not limited to video KYC process, scan & pay etc.
+Access to the microphone to record audio for carrying out video KYC process, voice typing etc.
+Access to files from your mobile device such as audio, video files for the functioning of many in-app functionalities including, but not limited to in-app chat.
+
+Other access and Connectivity Information:Access to Wi-Fi details through SSID information from your device, to notify users about the security of the Wi-Fi network.
+Access to the Near field Communication (NFC) chip on device to enable tap to pay functionality.
+
+We may access Short Messaging Service (SMS) messages stored on your device for purposes including, but not limited to, registering you and your device for payment or other services, reading One-Time Passwords (OTPs) for logins and payments, strengthening the security of your account, and sending reminders for bill payments and recharges. We may also use these messages for any other legitimate purpose, but only with your explicit consent.
+Device Binding and Authentication: Information and processes associated with binding your mobile device to your Paytm account and authenticating your identity for secure access to our services, including UPI registration and activation, setting or resetting your UPI PIN, transaction authentication and prevention of unauthorised access, fraud and misuse.
+
+4. HOW DOES PAYTM PROCESS YOUR PERSONAL DATA?
+Paytm collects and processes your Personal Data, with your consent or on other lawful grounds, including legitimate uses permitted under applicable law, for the purposes of conducting its business operations, providing and facilitating access to its products and services, and fulfilling its legal and regulatory obligations. Such processing may include, but is not limited to, the following:
+To process your Personal Data for the purposes for which it is voluntarily provided to us. For example, when you make a purchase and request a receipt, Paytm may process your Personal Data to generate and provide the receipt.
+To facilitate, process and maintain records of transactions carried out through our Platform.
+To review and process applications, requirements, requests and instructions submitted by you in connection with our products and services.
+To verify your identity for providing or offering our products and services.
+To respond to your queries, requests, feedback and grievances.
+To communicate updates regarding changes to our products and services and the applicable terms and conditions, including the terms governing the Paytm Platform.
+To identify, detect and monitor suspicious activities and potentially fraudulent transactions, and notify you of such activities or take appropriate action, including blocking or restricting transactions through our risk management systems
+To receive, investigate and resolve complaints, claims, disputes and grievances raised by you or third parties.
+To conduct screenings, audits and due diligence checks, and maintain records in connection with our business operations and applicable requirements.
+To undertake research, analytics and assessments for developing, offering and improving our products and services, including their security, performance and quality.
+To develop new products, services and features and to monitor, evaluate and review existing products and services.
+To enable us to display advertisements, personalised offers, promotions, search results and location-based services that may be relevant to your preferences, interests and interactions with our Platform.
+To facilitate the pre-population of information on third-party websites or platforms when you access such websites or platforms through advertisements or other links displayed on our Platform.
+To undertake financial, regulatory, statutory and management reporting and to develop, maintain and implement risk management models.
+To comply with judgments, decrees, directions and orders issued by courts, tribunals, regulatory authorities and other competent authorities under applicable Indian laws, and to address contractual or civil claims under applicable foreign laws.
+To fulfil government requirements relating to subsidies, benefits, services, certificates, licences and permits, and matters concerning the sovereignty, integrity and security of India.
+To comply with legal and regulatory obligations, including requirements to disclose information to the State or its instrumentalities under applicable law.
+To respond to medical emergencies involving a threat to life or health, and to facilitate necessary assistance or services during disasters, epidemics or disease outbreaks.
+
+5. HOW DOES PAYTM HANDLE PERSONAL DATA OF CHILDREN AND PERSONS WITH DISABILITY?
+The services offered through the Paytm Platform are intended for individuals who are 18 years of age or above. Accordingly, Paytm does not knowingly solicit or collect Personal Data of individuals below the age of 18 years. Where the collection or processing of a child's Personal Data is required or permitted under applicable law, Paytm will obtain verifiable consent from the child's parent or lawful guardian, as applicable, before undertaking such processing. Such Personal Data will be processed in accordance with applicable laws and in a manner that does not cause harm to the child.
+In respect of Persons with Disabilities who require a lawful guardian to act on their behalf, Paytm will obtain verifiable consent from the lawful guardian before processing their Personal Data, in accordance with applicable law.
+Paytm does not undertake tracking, behavioural monitoring or targeted advertising directed at children in connection with their Personal Data.
+
+6. DOES PAYTM USE COOKIES AND OTHER TRACKING TECHNOLOGIES?
+Paytm may use cookies and other similar tracking technologies, depending on the features offered, to enhance your browsing experience, analyse usage patterns, improve the functionality of our Platform and personalise content. Paytm does not collect Personal Data through cookies or other similar tracking technologies. However, where you have previously provided Personal Data to us, information collected through such technologies may be associated with the information already available to us.
+
+7. DOES PAYTM SHARE PERSONAL DATA WITH THIRD PARTIES, SUBSIDIARIES OR AFFILIATES?
+Paytm share your Personal Data, on a “need-to-know” basis, with our designated personnel, third-party service providers, Subsidiaries, Affiliates, business partners and other relevant entities, as necessary for providing our products and services, facilitating transactions, carrying out our business operations or complying with applicable legal and regulatory requirements.
+
+8. DOES PAYTM SHARE YOUR PERSONAL DATA INTERNATIONALLY?
+Paytm may process, store, and retain your Personal Data on its servers where the data centres are located, and/ or on the servers of third parties having contractual relationships with it. We do not transfer any Personal Data to such a country or territory outside India as restricted by the Government.
+
+9. HOW DOES PAYTM KEEP YOUR PERSONAL DATA SAFE?
+Paytm takes reasonable security measures to protect your Personal Data against unauthorised access, disclosure, alteration, loss, misuse or destruction. We implement appropriate technical and organisational security measures, including access controls and encryption, to safeguard Personal Data processed through our systems and infrastructure.
+Paytm's information security practices are designed to protect the confidentiality, integrity and availability of Personal Data. These measures include, but are not limited to, the following:
+Encryption and Data Security: Implementing appropriate encryption and data protection measures to safeguard Personal Data processed and stored across our systems and infrastructure.
+Access Controls: Implementing appropriate access restrictions and authorisation mechanisms to regulate access to Personal Data.
+Authentication and Verification: Using appropriate authentication and verification mechanisms to safeguard access to Paytm's systems, accounts and information.
+Information Security Management: Implementing security policies, procedures and controls to protect the confidentiality, integrity and availability of information.
+Security Monitoring and Assessments: Undertaking appropriate security monitoring, assessments and reviews to identify and address potential vulnerabilities and security risks.
+Payment Card Security: When you submit credit or payment card information, we encrypt it in compliance with the Payment Card Industry Data Security Standard (PCI DSS).
+Account and App SecurityApp-Level Protection: The Paytm Application offers multiple layers of security, including login/logout options and an app lock feature for payments, which you may choose to enable.
+Device-Level Protection: Once you are logged in, your account cannot be accessed on a different device without additional security checks, such as extra authentication or a One-Time Password (OTP).
+
+While Paytm implements reasonable security measures, no system is completely secure. We cannot guarantee absolute protection of Personal Data against factors beyond our control, such as hacking, viruses, unauthorised dissemination, firewall breaches or force majeure events.However Paytm periodically reviews and updates its security practices and safeguards to address evolving risks and keep your Personal Data protected.
+
+10. HOW LONG DOES PAYTM KEEP YOUR DATA?
+Paytm retains your Personal Data for as long as necessary to fulfil the purposes for which it was collected and to comply with applicable legal and regulatory requirements.
+Paytm may retain your Personal Data, but are not limited to , for a longer period where necessary:
+To comply with applicable legal, statutory and regulatory requirements.
+To prevent, detect or investigate fraud, misuse or other security-related incidents.
+In connection with pending or anticipated legal proceedings, claims, disputes or regulatory investigations.
+To comply with directions or orders issued by courts, government authorities or regulatory bodies.
+To establish, exercise or defend Paytm's legal rights and protect its interests, property, products and services.
+
+You may request deletion of your Paytm account through the available account deletion mechanisms on the Paytm Platform through Paytm’s desktop website, mobile WAP site, or mobile application.Requests for deletion of Personal Data will be handled in accordance with applicable laws and regulatory requirements. Certain Personal Data may continue to be retained where required or permitted under applicable law.
+
+11. WHAT ARE YOUR RIGHTS OVER YOUR PERSONAL DATA?
+You have control over your Personal Data and may exercise your choices in relation to its collection, use and processing by contacting us through the channels made available on the Paytm Platform. You may submit requests in relation to your Personal Data at any time, free of charge.
+To protect your Personal Data and prevent unauthorised access, disclosure or modification, we may request additional information or undertake reasonable verification measures to establish your identity before processing any request. We will review and respond to your requests within the applicable timelines, in accordance with our internal processes and applicable laws.
+We may be unable to fulfil a request, in whole or in part, where we are required to retain the relevant Personal Data under applicable laws (as explained in Section 10), where such data is necessary for providing or completing a transaction or service requested by you, or where we are otherwise legally permitted to decline such request.
+
+12. HOW WILL YOU KNOW ABOUT CHANGES TO THIS PRIVACY STATEMENT?
+Paytm may update or modify this Privacy Statement from time to time to reflect changes in our business processes, privacy practices, applicable industry standards, or legislative and regulatory requirements.
+The latest version of this Privacy Statement will always be available at https://paytm.com/company/terms-and-conditions . You are encouraged to review the "Document Last Updated" date to understand when this Privacy Statement was last updated.
+In case of any significant changes, we will notify you via email or display on our website. You will have the opportunity to review the updated Privacy Statement before deciding to continue using our products or services.
+
+13. HOW CAN YOU CONTACT US?
+You can contact us on any aspect of this Privacy Statement, or with any grievance(s) about your Personal Data, by writing to [email protected]. We will acknowledge receipt of your grievance and endeavour to address and resolve the request.
+If you are not satisfied with the resolution provided, you may write to us again at the same email address, requesting a review of your grievance. We will review the matter and escalate it to the appropriate team, wherever necessary, for further examination and resolution.
+
+APPENDIX
+DEFINITIONS
+Affiliate- In relation to another company, it means a company in which that other company has a significant influence, but which is not a subsidiary company of the company having such influence and includes a joint venture company.
+Data Principal- The individual to whom the Personal Data relates and where such individual is-
+a child, includes the parents or lawful guardian of such a child.
+a person with disability, including her lawful guardian, acting on her behalf.
+
+This includes Paytm’s users, employees, and other individuals whose Personal Data is being processed by the Company.
+Persons with Disability- It includes those who have long term physical, mental, intellectual, or sensory impairments which in interaction with various barriers may hinder their full and effective participation in society on an equal basis with others.
+Subsidiary- Subsidiary company or subsidiary, in relation to any other company (the holding company), means a company in which the holding company—
+controls the composition of the Board of Directors,
+exercises or controls more than one-half of the total share capital either at its own or together with one or more of its subsidiary companies
+
+Provided that such class or classes of holding companies as may be prescribed shall not have layers of subsidiaries beyond such numbers as may be prescribed.
+Third Parties- Any individual or entity who processes Personal Data on behalf of Paytm. Third Parties include but are not limited to Partners and Service Providers.
+Document Last Updated : 25th Nov 2026
+
+ Investor Relations
+HomeOverviewOur Business
+
+FinancialsFinancial ResultsAnnual Report & Other documents
+
+Filings & Press ReleasesAll Stock Exchange FilingsPress Releases
+
+News & EventsMedia ArticlesAwardsVideosBlogPress Kit
+
+Corporate GovernanceBoard of Directors & CommitteesGeneral MeetingsCSRESG ProfilePolicies & Other Documents
+
+ResourcesInvestor Relations ContactsFrequently Asked Questions
+
+OverviewOur Business
+Financial ResultsAnnual Report & Other documents
+All Stock Exchange FilingsPress Releases
+Media ArticlesAwardsVideosBlogPress Kit
+Board of Directors & CommitteesGeneral MeetingsCSRESG ProfilePolicies & Other Documents
+Investor Relations ContactsFrequently Asked Questions
+
+More about Paytm
+24X7 Help If we fall short of your expectations in any way, let us know.
+100% Assurance If you face any issue, your money is immediately refunded. Sit back shop on.
+Paytm Trust Your money is yours. All refunds come with no question asked guarantee.
+
+About Us24x7 HelpPartner with usGrievance policyBlogBug bountyPrivacyTerms & Conditions
+Become a Seller & EarnPaytm for Business
+
+Be Safe. Be VigilantPlease do not share your Paytm password, Credit/Debit card pin, other confidential information with anyone even if he/she claims to be from Paytm. We advise our customers to completely ignore such communications & report to us at [email protected]
+
+DisclaimersCashback is 'Paytm loyalty cashback' given by 'Pay with Paytm' payment platform. It can be used to pay for goods & services sold by merchants that accept 'Pay with Paytm'
+
+Bank Grade Security with
+
+Company
+About Us
+CSR
+Blog
+Contact Us
+Terms & Conditions
+SustainabilityESG ProfileSustainability at Paytm
+
+ESG ProfileSustainability at Paytm
+
+UPI Payment App (Android)
+UPI Payment App (iOS)
+FAQs
+
+Career
+
+Recharge & pay bills
+Mobile RechargeMobile RechargeAirtel RechargeBSNL RechargeJio RechargeMTNL RechargeVodafone Idea Recharge
+
+Mobile Bill PaymentMobile Bill PaymentAirtel Bill PaymentBSNL Bill PaymentJio Bill PaymentMTNL DOLPHIN Bill PaymentVodafone Idea Bill Payment
+
+Datacard RechargeDatacard RechargeAirtel Datacard RechargeBSNL Datacard RechargeIdea Datacard RechargeJio Datacard RechargeMTNL Datacard RechargeVodafone Idea Datacard Recharge
+
+Datacard Bill PaymentDatacard Bill PaymentAirtel Datacard Bill PaymentBSNL Datacard Bill PaymentIdea Datacard Bill PaymentMTNL Datacard Bill PaymentVodafone Datacard Bill Payment
+
+Dth RechargeDth RechargeAirtel Digital TV RechargeDish TV RechargeSun Direct RechargeTata Sky Recharged2h Recharge
+
+Electricity Bill PaymentElectricity Bill PaymentAndhra Pradesh Electricity Bill PaymentArunachal Pradesh Electricity Bill PaymentAssam Electricity Bill PaymentBihar Electricity Bill PaymentChandigarh Electricity Bill PaymentChhattisgarh Electricity Bill PaymentDadra and Nagar Haveli Electricity Bill PaymentDaman And Diu Electricity Bill PaymentGoa Electricity Bill PaymentGujarat Electricity Bill PaymentHaryana Electricity Bill PaymentHimachal Pradesh Electricity Bill PaymentJammu and Kashmir Electricity Bill PaymentJharkhand Electricity Bill PaymentKarnataka Electricity Bill PaymentKerala Electricity Bill PaymentLakshadweep Electricity Bill PaymentMadhya Pradesh Electricity Bill PaymentMaharashtra Electricity Bill PaymentManipur Electricity Bill PaymentMeghalaya Electricity Bill PaymentMizoram Electricity Bill PaymentNagaland Electricity Bill PaymentNew Delhi Electricity Bill PaymentOdisha Electricity Bill PaymentPondicherry Electricity Bill PaymentPunjab Electricity Bill PaymentRajasthan Electricity Bill PaymentSikkim Electricity Bill PaymentTamil Nadu Electricity Bill PaymentTelangana Electricity Bill PaymentTripura Electricity Bill PaymentUttar Pradesh Electricity Bill PaymentUttarakhand Electricity Bill PaymentWest Bengal Electricity Bill Payment
+
+Mobile RechargeAirtel RechargeBSNL RechargeJio RechargeMTNL RechargeVodafone Idea Recharge
+Mobile Bill PaymentAirtel Bill PaymentBSNL Bill PaymentJio Bill PaymentMTNL DOLPHIN Bill PaymentVodafone Idea Bill Payment
+Datacard RechargeAirtel Datacard RechargeBSNL Datacard RechargeIdea Datacard RechargeJio Datacard RechargeMTNL Datacard RechargeVodafone Idea Datacard Recharge
+Datacard Bill PaymentAirtel Datacard Bill PaymentBSNL Datacard Bill PaymentIdea Datacard Bill PaymentMTNL Datacard Bill PaymentVodafone Datacard Bill Payment
+Dth RechargeAirtel Digital TV RechargeDish TV RechargeSun Direct RechargeTata Sky Recharged2h Recharge
+Electricity Bill PaymentAndhra Pradesh Electricity Bill PaymentArunachal Pradesh Electricity Bill PaymentAssam Electricity Bill PaymentBihar Electricity Bill PaymentChandigarh Electricity Bill PaymentChhattisgarh Electricity Bill PaymentDadra and Nagar Haveli Electricity Bill PaymentDaman And Diu Electricity Bill PaymentGoa Electricity Bill PaymentGujarat Electricity Bill PaymentHaryana Electricity Bill PaymentHimachal Pradesh Electricity Bill PaymentJammu and Kashmir Electricity Bill PaymentJharkhand Electricity Bill PaymentKarnataka Electricity Bill PaymentKerala Electricity Bill PaymentLakshadweep Electricity Bill PaymentMadhya Pradesh Electricity Bill PaymentMaharashtra Electricity Bill PaymentManipur Electricity Bill PaymentMeghalaya Electricity Bill PaymentMizoram Electricity Bill PaymentNagaland Electricity Bill PaymentNew Delhi Electricity Bill PaymentOdisha Electricity Bill PaymentPondicherry Electricity Bill PaymentPunjab Electricity Bill PaymentRajasthan Electricity Bill PaymentSikkim Electricity Bill PaymentTamil Nadu Electricity Bill PaymentTelangana Electricity Bill PaymentTripura Electricity Bill PaymentUttar Pradesh Electricity Bill PaymentUttarakhand Electricity Bill PaymentWest Bengal Electricity Bill Payment
+
+Landline Bill PaymentLandline Bill PaymentACT Broadband Bill PaymentANI Network Bill PaymentAirtel Bill PaymentAlliance Broadband Bill PaymentAsianet Broadband Bill PaymentBSNL Bill PaymentBSNL Landline Corporate Bill PaymentComway Broadband Bill PaymentConnect Bill PaymentDen Broadband Bill PaymentDigiway Net Bill PaymentDreamtel Broadband Bill PaymentExcell Broadband Bill PaymentFlash Fibernet Bill PaymentFoxtel Broadband Bill PaymentFusionnet Bill PaymentGBPS Broadband Bill PaymentGIGANTIC Broadband Bill PaymentGTPL Broadband Bill PaymentHBS Network Bill PaymentHathway Broadband Bill PaymentINSTALINKS Bill PaymentION Bill PaymentInstanet Broadband Bill PaymentIshan Netsol Bill PaymentMTNL Delhi Bill PaymentMTNL Mumbai Bill PaymentMach1 Broadband Bill PaymentMeghbela Bill PaymentMicroscan Bill PaymentMnet Broadband Bill PaymentNetplus Broadband Bill PaymentNextra Broadband Bill PaymentONE Broadband Bill PaymentPraction Network Bill PaymentSPECTRA Bill PaymentSikka Broadband Bill PaymentSiti Broadband Bill PaymentSwift Net Broadband Bill PaymentTTN Broadband Bill PaymentTata Sky Broadband Bill PaymentTata Tele Broadband Bill PaymentTikona Broadband Bill PaymentTimbl Broadband Bill PaymentUCN Broadband Bill PaymentVfibernet Broadband Bill PaymentYOU Broadband Bill Payment
+
+Broadband Bill PaymentBroadband Bill PaymentACT BroadbandANI Network BroadbandAirtel BroadbandAlliance BroadbandAsianet BroadbandBSNL BroadbandBSNL Landline Corporate BroadbandComway BroadbandConnect BroadbandDen BroadbandDigiway Net BroadbandDreamtel BroadbandExcell BroadbandFlash Fibernet BroadbandFoxtel BroadbandFusionnet BroadbandGBPS BroadbandGIGANTIC BroadbandGTPL BroadbandHBS Network BroadbandHathway BroadbandINSTALINKS BroadbandION BroadbandInstanet BroadbandIshan Netsol BroadbandMTNL Delhi BroadbandMTNL Mumbai BroadbandMach1 BroadbandMeghbela BroadbandMicroscan BroadbandMnet BroadbandNetplus BroadbandNextra BroadbandONE BroadbandPraction Network BroadbandSPECTRA BroadbandSikka BroadbandSiti BroadbandSwift Net BroadbandTTN BroadbandTata Sky BroadbandTata Tele BroadbandTikona BroadbandTimbl BroadbandUCN BroadbandVfibernet BroadbandYOU Broadband
+
+Gas Bill PaymentGas Bill PaymentAavantika Gas LtdAdani Gas LimitedAssam Gas Company LimitedBhagyanagar Gas LimitedCentral U.P. Gas LimitedCharotar Gas Sahakari Mandali LtdGAIL Gas LimitedGreen Gas Limited(GGL)Gujarat Gas LimitedHaryana City Gas - Kapil Chopra EnterpriseIRM Energy Private LimitedIndian Oil-Adani Gas Private LimitedIndraprastha Gas LimitedMahanagar Gas- MumbaiMaharashtra Natural Gas Limited (MNGL)Megha GasNaveriya Gas Pvt LtdSabarmati Gas Limited (SGL)Sanwariya Gas LimitedTorrent Gas Moradabad LimitedTripura Natural GasUnique Central Piped Gases Pvt Ltd (UCPGPL)Vadodara Gas Limited (VGL)
+
+Water Bill PaymentWater Bill PaymentBangalore Water Supply and Sewerage Board (BWSSB)Bhopal Municipal Corporation - WaterDelhi Development Authority (DDA) - WaterDelhi Jal Board (DJB)Department of Public Health Engineering-Water,MizoramGreater Warangal Municipal Corporation - WaterGwalior Municipal Corporation - WaterHaryana Urban Development AuthorityHyderabad Metropolitan Water Supply and Sewerage Board (HMWSSB)Indore Municipal Corporation - WaterJabalpur Municipal Corporation - WaterJalkal Vibhag Nagar Nigam PrayagrajKalyan Dombivali Municipal Corporation - WaterKerala Water Authority (KWA) - WaterMadhya Pradesh Urban (e-Nagarpalika) - WaterMunicipal Corporation Chandigarh - WaterMunicipal Corporation Jalandhar- WaterMunicipal Corporation of AmritsarMunicipal Corporation of Faridabad -WaterMunicipal Corporation of Gurugram (MCG) -WaterMunicipal Corporation of Ludhiana -WaterMysuru City CorporationNagpur Municipal Corporation- Orange City Water NagpurNanded Waghala City Municipal Corporation -WaterNew Delhi Municipal Council (NDMC) - WaterPort Blair Municipal Council - WaterPublic Health Engineering Department,HaryanaPune Municipal Corporation - WaterPunjab Municipal Corporation/CouncilRanchi Municipal CorporationSilvassa Municipal CouncilSurat Municipal Corporation - WaterTumkur City Corporation-Water and UGDUrban Improvement Trust (UIT) - BhiwadiUttarakhand Jal SansthanVatva Industrial Estate Infrastructure Development Ltd
+
+Metro Card RechargeMetro Card RechargeBengaluru Metro Card RechargeDelhi Metro Card RechargeHyderabad Metro Card RechargeMumbai Metro Card Recharge
+
+Municipal RechargeMunicipal RechargeAhmedabad Municipal CorporationBelagavi City CorporationBilaspur Municipal Corporation (Chattisgarh)Greater Chennai CorporationGreater Visakhapatnam Municipal Corporation (GVMC)Greater Warangal Municipal CorporationHubli-Dharwad Municipal CorporationKalyan Dombivali Municipal Corporation - Property TaxLucknow Municipal Corporation House TaxMadhya Pradesh Urban (e-Nagarpalika) - Property TaxMunicipal Corporation of FaridabadMunicipal Corporation of Gurugram - MCGMunicipal Corporation of KarnalMunicipal Corporation of PanchkulaMunicipal Corporation of SonepatNagar Nigam AligarhNagar Nigam SaharanpurNanded Waghala City Municipal CorporationPatna Municipal CorporationPort Blair Municipal CouncilPrayagraj Nagar NigamShivamogga City CorporationTumkur City CorporationVasai Virar City Municipal CorporationVijayapura City Corporation
+
+Landline Bill PaymentACT Broadband Bill PaymentANI Network Bill PaymentAirtel Bill PaymentAlliance Broadband Bill PaymentAsianet Broadband Bill PaymentBSNL Bill PaymentBSNL Landline Corporate Bill PaymentComway Broadband Bill PaymentConnect Bill PaymentDen Broadband Bill PaymentDigiway Net Bill PaymentDreamtel Broadband Bill PaymentExcell Broadband Bill PaymentFlash Fibernet Bill PaymentFoxtel Broadband Bill PaymentFusionnet Bill PaymentGBPS Broadband Bill PaymentGIGANTIC Broadband Bill PaymentGTPL Broadband Bill PaymentHBS Network Bill PaymentHathway Broadband Bill PaymentINSTALINKS Bill PaymentION Bill PaymentInstanet Broadband Bill PaymentIshan Netsol Bill PaymentMTNL Delhi Bill PaymentMTNL Mumbai Bill PaymentMach1 Broadband Bill PaymentMeghbela Bill PaymentMicroscan Bill PaymentMnet Broadband Bill PaymentNetplus Broadband Bill PaymentNextra Broadband Bill PaymentONE Broadband Bill PaymentPraction Network Bill PaymentSPECTRA Bill PaymentSikka Broadband Bill PaymentSiti Broadband Bill PaymentSwift Net Broadband Bill PaymentTTN Broadband Bill PaymentTata Sky Broadband Bill PaymentTata Tele Broadband Bill PaymentTikona Broadband Bill PaymentTimbl Broadband Bill PaymentUCN Broadband Bill PaymentVfibernet Broadband Bill PaymentYOU Broadband Bill Payment
+Broadband Bill PaymentACT BroadbandANI Network BroadbandAirtel BroadbandAlliance BroadbandAsianet BroadbandBSNL BroadbandBSNL Landline Corporate BroadbandComway BroadbandConnect BroadbandDen BroadbandDigiway Net BroadbandDreamtel BroadbandExcell BroadbandFlash Fibernet BroadbandFoxtel BroadbandFusionnet BroadbandGBPS BroadbandGIGANTIC BroadbandGTPL BroadbandHBS Network BroadbandHathway BroadbandINSTALINKS BroadbandION BroadbandInstanet BroadbandIshan Netsol BroadbandMTNL Delhi BroadbandMTNL Mumbai BroadbandMach1 BroadbandMeghbela BroadbandMicroscan BroadbandMnet BroadbandNetplus BroadbandNextra BroadbandONE BroadbandPraction Network BroadbandSPECTRA BroadbandSikka BroadbandSiti BroadbandSwift Net BroadbandTTN BroadbandTata Sky BroadbandTata Tele BroadbandTikona BroadbandTimbl BroadbandUCN BroadbandVfibernet BroadbandYOU Broadband
+Gas Bill PaymentAavantika Gas LtdAdani Gas LimitedAssam Gas Company LimitedBhagyanagar Gas LimitedCentral U.P. Gas LimitedCharotar Gas Sahakari Mandali LtdGAIL Gas LimitedGreen Gas Limited(GGL)Gujarat Gas LimitedHaryana City Gas - Kapil Chopra EnterpriseIRM Energy Private LimitedIndian Oil-Adani Gas Private LimitedIndraprastha Gas LimitedMahanagar Gas- MumbaiMaharashtra Natural Gas Limited (MNGL)Megha GasNaveriya Gas Pvt LtdSabarmati Gas Limited (SGL)Sanwariya Gas LimitedTorrent Gas Moradabad LimitedTripura Natural GasUnique Central Piped Gases Pvt Ltd (UCPGPL)Vadodara Gas Limited (VGL)
+Water Bill PaymentBangalore Water Supply and Sewerage Board (BWSSB)Bhopal Municipal Corporation - WaterDelhi Development Authority (DDA) - WaterDelhi Jal Board (DJB)Department of Public Health Engineering-Water,MizoramGreater Warangal Municipal Corporation - WaterGwalior Municipal Corporation - WaterHaryana Urban Development AuthorityHyderabad Metropolitan Water Supply and Sewerage Board (HMWSSB)Indore Municipal Corporation - WaterJabalpur Municipal Corporation - WaterJalkal Vibhag Nagar Nigam PrayagrajKalyan Dombivali Municipal Corporation - WaterKerala Water Authority (KWA) - WaterMadhya Pradesh Urban (e-Nagarpalika) - WaterMunicipal Corporation Chandigarh - WaterMunicipal Corporation Jalandhar- WaterMunicipal Corporation of AmritsarMunicipal Corporation of Faridabad -WaterMunicipal Corporation of Gurugram (MCG) -WaterMunicipal Corporation of Ludhiana -WaterMysuru City CorporationNagpur Municipal Corporation- Orange City Water NagpurNanded Waghala City Municipal Corporation -WaterNew Delhi Municipal Council (NDMC) - WaterPort Blair Municipal Council - WaterPublic Health Engineering Department,HaryanaPune Municipal Corporation - WaterPunjab Municipal Corporation/CouncilRanchi Municipal CorporationSilvassa Municipal CouncilSurat Municipal Corporation - WaterTumkur City Corporation-Water and UGDUrban Improvement Trust (UIT) - BhiwadiUttarakhand Jal SansthanVatva Industrial Estate Infrastructure Development Ltd
+Metro Card RechargeBengaluru Metro Card RechargeDelhi Metro Card RechargeHyderabad Metro Card RechargeMumbai Metro Card Recharge
+Municipal RechargeAhmedabad Municipal CorporationBelagavi City CorporationBilaspur Municipal Corporation (Chattisgarh)Greater Chennai CorporationGreater Visakhapatnam Municipal Corporation (GVMC)Greater Warangal Municipal CorporationHubli-Dharwad Municipal CorporationKalyan Dombivali Municipal Corporation - Property TaxLucknow Municipal Corporation House TaxMadhya Pradesh Urban (e-Nagarpalika) - Property TaxMunicipal Corporation of FaridabadMunicipal Corporation of Gurugram - MCGMunicipal Corporation of KarnalMunicipal Corporation of PanchkulaMunicipal Corporation of SonepatNagar Nigam AligarhNagar Nigam SaharanpurNanded Waghala City Municipal CorporationPatna Municipal CorporationPort Blair Municipal CouncilPrayagraj Nagar NigamShivamogga City CorporationTumkur City CorporationVasai Virar City Municipal CorporationVijayapura City Corporation
+
+Toll RechargeToll RechargeBangalore Elevated Tollway Pvt. Ltd. (BETPL)MEP - Mumbai Entry/Exit PointsNice E-Pay
+
+Credit Bill PaymentCredit Bill PaymentHDFC Credit Card Bill PaymentAU Bank Credit Card Bill PaymentBandhan Bank Credit Card Bill PaymentBank of India Credit Card Bill PaymentCUB Credit Card Bill PaymentDBS Bank Credit Card Bill PaymentDCB Bank Credit Card Bill PaymentDhanlaxmi Bank Limited Credit Card Bill PaymentEdge CSB Bank RuPay Credit Card Bill PaymentESAF Bank Credit Card Bill PaymentHDFC Bank Pixel Credit Card Bill PaymentIDBI Bank Credit Card Bill PaymentIndian bank credit card Bill PaymentIOB Credit Card Bill PaymentOne - BOBCARD Credit Card Bill PaymentOne Card - Indian Bank Credit Card Bill PaymentOne Card - South Indian Credit Card Bill PaymentPunjab National Bank Credit Card Bill PaymentSaraswat Co-Operative Bank Ltd Credit Card Bill PaymentSBM Bank India Limited Credit Card Bill PaymentSuryoday Small Finance Bank Credit Card Bill PaymentYes Bank Credit Card Bill Payment
+
+Cabletv RechargeCabletv RechargeACT Digital TVAsianet Digital TVGTPL Cable TVHathwayICC NetworkInDigitalNXTDigitalUCN TV
+
+DevotionDevotionBanke Bihari VrindavanDargah Hazrat KamaluddinISKCON BangaloreLalbaugcha Raja GanpatiNizamuddin DargahShree Kashi Vishwanath Mandir TrustShree Lenyadri Ganpati Devsthan TrustShri Badrinath TempleShri Kedarnath TempleSomnath TempleVrindavan Chandrodaya Mandir
+
+Fastag RechargeFastag RechargeAxis BankBank of BarodaHDFC BankIDFC First BankIndian Highways Management CompanyIndusInd BankKotak Mahindra Bank
+
+Recharge & Bill Payments App (Android)
+
+Toll RechargeBangalore Elevated Tollway Pvt. Ltd. (BETPL)MEP - Mumbai Entry/Exit PointsNice E-Pay
+Credit Bill PaymentHDFC Credit Card Bill PaymentAU Bank Credit Card Bill PaymentBandhan Bank Credit Card Bill PaymentBank of India Credit Card Bill PaymentCUB Credit Card Bill PaymentDBS Bank Credit Card Bill PaymentDCB Bank Credit Card Bill PaymentDhanlaxmi Bank Limited Credit Card Bill PaymentEdge CSB Bank RuPay Credit Card Bill PaymentESAF Bank Credit Card Bill PaymentHDFC Bank Pixel Credit Card Bill PaymentIDBI Bank Credit Card Bill PaymentIndian bank credit card Bill PaymentIOB Credit Card Bill PaymentOne - BOBCARD Credit Card Bill PaymentOne Card - Indian Bank Credit Card Bill PaymentOne Card - South Indian Credit Card Bill PaymentPunjab National Bank Credit Card Bill PaymentSaraswat Co-Operative Bank Ltd Credit Card Bill PaymentSBM Bank India Limited Credit Card Bill PaymentSuryoday Small Finance Bank Credit Card Bill PaymentYes Bank Credit Card Bill Payment
+Cabletv RechargeACT Digital TVAsianet Digital TVGTPL Cable TVHathwayICC NetworkInDigitalNXTDigitalUCN TV
+DevotionBanke Bihari VrindavanDargah Hazrat KamaluddinISKCON BangaloreLalbaugcha Raja GanpatiNizamuddin DargahShree Kashi Vishwanath Mandir TrustShree Lenyadri Ganpati Devsthan TrustShri Badrinath TempleShri Kedarnath TempleSomnath TempleVrindavan Chandrodaya Mandir
+Fastag RechargeAxis BankBank of BarodaHDFC BankIDFC First BankIndian Highways Management CompanyIndusInd BankKotak Mahindra Bank
+
+Recharge & Bill Payments App (iOS)
+
+Pay Loan EMI, Insurance Premiums & Education Fee
+Pay Loan EMIPay Loan EMIAU Small Finance Bank LimitedAadhar Housing Finance Ltd.Aavas Financiers LimitedAchiievers Gold LoanAdani Capital Private LimitedAdani Housing FinanceAditya Birla CapitalAditya Birla Housing Finance LimitedAeon CreditAgora Microfinance India Ltd - AMILAltum Credo Home FinanceAnnapurna Finance Private Limited-MFIAnnapurna Finance Private Limited-MSMEAptus Finance India Private LimitedAptus Value Housing Finance India LimitedArohan Financial Services LimitedAscend CapitalAvailAvanse Financial Services LtdAxis Bank Limited - Retail LoanAxis Bank Limited-MicrofinanceAxis Finance LimitedBERAR Finance LimitedBaid Leasing and FinanceBajaj Auto FinanceBajaj Finance LimitedBajaj Housing Finance LtdBharat Financial Inclusion LtdBussan Auto FinanceCapital FloatCapri Global Capital LimitedCapri Global Housing FinanceCars24 Financial Services Private LimitedChaitanya India Fin Credit Pvt LtdCholamandalamClixCredit FairCredit Wise CapitalCreditAccess Grameen - MicrofinanceCreditAccess Grameen - Retail FinanceCredyDCB Bank Loan RepaymentDMI FinanceDMI Housing FinanceDigamber Capfin LimitedDvara Kshetriya Gramin Financials Private LimitedEasy Home Finance LimitedEduvanz Financing Pvt. Ltd.Ess Kay Fincorp LimitedFaircentFincare Small Finance BankFintree FinanceFlexSalaryFlexiLoansFullerton India Housing Finance LimitedFullerton India credit company limitedG U Financial Services Pvt LtdHDB Financial ServicesHDFC Bank LtdHDFC Home LoanHero FinCorpHiranandani Financial Services Pvt LtdHome CreditHome First Finance Company India LimitedICICI Bank Ltd - LoansIDFC First Bank LimitedIIFL Finance LimitedIIFL Home FinanceINDUSIND BANK - CFDInCredIndia Home Loan LimitedIndiabulls Commercial Credit LtdIndiabulls Consumer Finance LimitedIndiabulls Housing Finance LimitedIndiashelter Housing FinanceIndifiJain AutofinJain Motor FinmartJana Small Finance BankJanakalyan Financial Services Private LimitedJohn Deere Financial India Private LimitedKanakadurga Finance LimitedKhush Housing Finance Pvt LtdKinara CapitalKisshtKosamattam FinanceKotak Mahindra Bank Ltd.-LoansKotak Mahindra Prime LimitedL&T Finance LimitedL&T Housing FinanceLenDenClubLight Microfinance Private LimitedLoan Through PaytmLokSuvidhaMAS Financial Services LimitedMAS Rural Housing & Mortgage Finance LtdMagma Fincorp LtdMahaveer Finance India LimitedMahindra Home FinanceManappuramManappuram Finance Limited-Vehicle LoanManba Finance LimitedMaxvalue Credits And Investments LtdMidland Microfin LtdMintifi Finserve Private LimitedMitron CapitalMoneyTapMotilal Oswal Home Finance LimitedMuthoot Capital Service LtdMuthoot Finance LtdMuthoot Fincorp Ltd.Muthoot Gold Bullion CorporationMuthoot Microfin LimitedNM FinanceNeev FinanceNetafim Agricultural Financing Agency Pvt. Ltd.Nidhilakshmi FinanceNikonNovelty Finance LtdOHMYLOANOMLP2P.COMOrange Retail Finance India Pvt LtdOroboroOxyzo Financial Services Pvt LtdPNB Housing Finance Ltd.PaisaDukanPerfect FinancePooja FineleaseRBL Bank LtdRupeeRedeeSBFC Finance Pvt LtdSMEcornerSamasta Microfinance LimitedSarala Development & Microfinance Pvt. LtdShare Microfin LimitedShriram City Union Finance LimitedShriram Housing FinanceShriram Transport FinanceSnapmintStuCredSub-KSuryoday Small Finance BankSvatantra Microfin Private LimitedTVS Credit Services LimitedTata Capital Financial Services LimitedTata Capital Housing Finance LimitedThazhayil Nidhi LtdToyota Financial ServicesTribe3Ujjivan Small Finance BankUp Money LtdVarthanaVastu Housing Finance Corporation LimitedVistaar Financial services Private LimitedVolkswagen FinanceWheelsEMIWonder Home Finance LtdZestMoneyZiploani2i Funding
+
+Pay Insurance PremiumPay Insurance PremiumAditya Birla Sun Life Insurance Pay PremiumAegon Life Insurance Pay PremiumAviva Life Insurance Pay PremiumBajaj Allianz General Insurance Company Pay PremiumBajaj Allianz Life Insurance Pay PremiumBharti AXA Life Insurance Pay PremiumCanara HSBC OBC Life Insurance Pay PremiumEdelweiss Tokio Life Insurance Pay PremiumExide Life Insurance Pay PremiumFuture Generali India General Insurance Pay PremiumFuture Generali India Life Insurance Pay PremiumHDFC Ergo General Insurance Pay PremiumHDFC Life Insurance Pay PremiumICICI Prudential Life Insurance Pay PremiumIDBI Federal Life Insurance Pay PremiumIffco Tokio General Insurance Pay PremiumIndiaFirst Life Insurance Pay PremiumKotak Life Insurance Company Limited Pay PremiumLIC of India Insurance Pay PremiumMAX Life Insurance Pay PremiumMagma HDI General Insurance Pay PremiumMax Bupa Health Insurance Pay PremiumPNB Metlife Insurance Pay PremiumPramerica Life Insurance Limited Pay PremiumReliance General Insurance Pay PremiumReliance Nippon Life Insurance Pay PremiumReligare Health Insurance Pay PremiumRoyal Sundaram General Insurance Pay PremiumSBI General Insurance Limited Pay PremiumSBI Life Insurance Pay PremiumShriram General Insurance Pay PremiumShriram Life Insurance Co Ltd Pay PremiumStar Health and Allied Insurance Pay PremiumStar Union Dai- Ichi Life Insurance Pay PremiumTATA AIA Life Insurance Pay PremiumThe Oriental Insurance Company Pay PremiumUniversal Sompo General Insurance Pay Premium
+
+Pay Loan EMIAU Small Finance Bank LimitedAadhar Housing Finance Ltd.Aavas Financiers LimitedAchiievers Gold LoanAdani Capital Private LimitedAdani Housing FinanceAditya Birla CapitalAditya Birla Housing Finance LimitedAeon CreditAgora Microfinance India Ltd - AMILAltum Credo Home FinanceAnnapurna Finance Private Limited-MFIAnnapurna Finance Private Limited-MSMEAptus Finance India Private LimitedAptus Value Housing Finance India LimitedArohan Financial Services LimitedAscend CapitalAvailAvanse Financial Services LtdAxis Bank Limited - Retail LoanAxis Bank Limited-MicrofinanceAxis Finance LimitedBERAR Finance LimitedBaid Leasing and FinanceBajaj Auto FinanceBajaj Finance LimitedBajaj Housing Finance LtdBharat Financial Inclusion LtdBussan Auto FinanceCapital FloatCapri Global Capital LimitedCapri Global Housing FinanceCars24 Financial Services Private LimitedChaitanya India Fin Credit Pvt LtdCholamandalamClixCredit FairCredit Wise CapitalCreditAccess Grameen - MicrofinanceCreditAccess Grameen - Retail FinanceCredyDCB Bank Loan RepaymentDMI FinanceDMI Housing FinanceDigamber Capfin LimitedDvara Kshetriya Gramin Financials Private LimitedEasy Home Finance LimitedEduvanz Financing Pvt. Ltd.Ess Kay Fincorp LimitedFaircentFincare Small Finance BankFintree FinanceFlexSalaryFlexiLoansFullerton India Housing Finance LimitedFullerton India credit company limitedG U Financial Services Pvt LtdHDB Financial ServicesHDFC Bank LtdHDFC Home LoanHero FinCorpHiranandani Financial Services Pvt LtdHome CreditHome First Finance Company India LimitedICICI Bank Ltd - LoansIDFC First Bank LimitedIIFL Finance LimitedIIFL Home FinanceINDUSIND BANK - CFDInCredIndia Home Loan LimitedIndiabulls Commercial Credit LtdIndiabulls Consumer Finance LimitedIndiabulls Housing Finance LimitedIndiashelter Housing FinanceIndifiJain AutofinJain Motor FinmartJana Small Finance BankJanakalyan Financial Services Private LimitedJohn Deere Financial India Private LimitedKanakadurga Finance LimitedKhush Housing Finance Pvt LtdKinara CapitalKisshtKosamattam FinanceKotak Mahindra Bank Ltd.-LoansKotak Mahindra Prime LimitedL&T Finance LimitedL&T Housing FinanceLenDenClubLight Microfinance Private LimitedLoan Through PaytmLokSuvidhaMAS Financial Services LimitedMAS Rural Housing & Mortgage Finance LtdMagma Fincorp LtdMahaveer Finance India LimitedMahindra Home FinanceManappuramManappuram Finance Limited-Vehicle LoanManba Finance LimitedMaxvalue Credits And Investments LtdMidland Microfin LtdMintifi Finserve Private LimitedMitron CapitalMoneyTapMotilal Oswal Home Finance LimitedMuthoot Capital Service LtdMuthoot Finance LtdMuthoot Fincorp Ltd.Muthoot Gold Bullion CorporationMuthoot Microfin LimitedNM FinanceNeev FinanceNetafim Agricultural Financing Agency Pvt. Ltd.Nidhilakshmi FinanceNikonNovelty Finance LtdOHMYLOANOMLP2P.COMOrange Retail Finance India Pvt LtdOroboroOxyzo Financial Services Pvt LtdPNB Housing Finance Ltd.PaisaDukanPerfect FinancePooja FineleaseRBL Bank LtdRupeeRedeeSBFC Finance Pvt LtdSMEcornerSamasta Microfinance LimitedSarala Development & Microfinance Pvt. LtdShare Microfin LimitedShriram City Union Finance LimitedShriram Housing FinanceShriram Transport FinanceSnapmintStuCredSub-KSuryoday Small Finance BankSvatantra Microfin Private LimitedTVS Credit Services LimitedTata Capital Financial Services LimitedTata Capital Housing Finance LimitedThazhayil Nidhi LtdToyota Financial ServicesTribe3Ujjivan Small Finance BankUp Money LtdVarthanaVastu Housing Finance Corporation LimitedVistaar Financial services Private LimitedVolkswagen FinanceWheelsEMIWonder Home Finance LtdZestMoneyZiploani2i Funding
+Pay Insurance PremiumAditya Birla Sun Life Insurance Pay PremiumAegon Life Insurance Pay PremiumAviva Life Insurance Pay PremiumBajaj Allianz General Insurance Company Pay PremiumBajaj Allianz Life Insurance Pay PremiumBharti AXA Life Insurance Pay PremiumCanara HSBC OBC Life Insurance Pay PremiumEdelweiss Tokio Life Insurance Pay PremiumExide Life Insurance Pay PremiumFuture Generali India General Insurance Pay PremiumFuture Generali India Life Insurance Pay PremiumHDFC Ergo General Insurance Pay PremiumHDFC Life Insurance Pay PremiumICICI Prudential Life Insurance Pay PremiumIDBI Federal Life Insurance Pay PremiumIffco Tokio General Insurance Pay PremiumIndiaFirst Life Insurance Pay PremiumKotak Life Insurance Company Limited Pay PremiumLIC of India Insurance Pay PremiumMAX Life Insurance Pay PremiumMagma HDI General Insurance Pay PremiumMax Bupa Health Insurance Pay PremiumPNB Metlife Insurance Pay PremiumPramerica Life Insurance Limited Pay PremiumReliance General Insurance Pay PremiumReliance Nippon Life Insurance Pay PremiumReligare Health Insurance Pay PremiumRoyal Sundaram General Insurance Pay PremiumSBI General Insurance Limited Pay PremiumSBI Life Insurance Pay PremiumShriram General Insurance Pay PremiumShriram Life Insurance Co Ltd Pay PremiumStar Health and Allied Insurance Pay PremiumStar Union Dai- Ichi Life Insurance Pay PremiumTATA AIA Life Insurance Pay PremiumThe Oriental Insurance Company Pay PremiumUniversal Sompo General Insurance Pay Premium
+
+Book Travel & Entertainment
+Movie Ticket BookingMovie Ticket BookingDelhi-NCR Movie Ticket BookingBengaluru Movie Ticket BookingChennai Movie Ticket BookingHyderabad Movie Ticket BookingMumbai Movie Ticket BookingPune Movie Ticket BookingKolkata Movie Ticket BookingAhmedabad Movie Ticket BookingGurgaon Movie Ticket BookingChandigarh Movie Ticket BookingJaipur Movie Ticket BookingVizag Movie Ticket Booking
+
+Bus Ticket BookingBus Ticket BookingBangalore to Hyderabad BusHyderabad to Bangalore BusBangalore to Chennai BusChennai to Bangalore BusHyderabad to Vijayawada BusIndore to Bhopal BusBangalore to Goa BusVijayawada to Hyderabad BusHyderabad to Guntur BusChennai to Coimbatore BusBangalore to Pune BusDelhi to Manali BusMumbai to Bangalore BusDelhi to Jaipur BusPune to Bangalore BusPune to Goa BusDelhi to Chandigarh Bus
+
+Flight Tickets BookingFlight Tickets BookingDomestic Flight TicketsInternational Flight TicketsBengaluru to Delhi Flight TicketsMumbai to Delhi Flight TicketsDelhi to Kolkata Flight TicketsAhmedabad to Mumbai Flight TicketsMumbai to Bengaluru Flight TicketsHyderabad to Delhi Flight TicketsDelhi to Goa Flight TicketsMumbai to Chennai Flight TicketsPune to Delhi Flight TicketsMumbai to Goa Flight TicketsBangalore to Mumbai Flight TicketsChennai to Mumbai Flight TicketsBangalore to Goa Flight TicketsPune to Bangalore Flight Tickets
+
+Train Ticket BookingTrain Ticket BookingTrain Running StatusPNR StatusRailway EnquirySeat AvailabilityTatkal Railway ReservationRailway Reservation CancellationIRCTC LoginDelhi Mumbai TrainsAhmedabad Mumbai TrainsDelhi Hyderabad TrainsMysore Bangalore TrainsChennai Bangalore TrainsAjmer Jaipur TrainsDelhi Bangalore Trains
+
+Upcoming MoviesUpcoming MoviesHindiEnglishTeluguTamilMarathiBiographyDramaHistoryActionThrillerSportFantasyAnimationRomanticComedyAdventureHorrorMysteryScience and Fiction
+
+Trains Sitemap
+
+Movie Ticket BookingDelhi-NCR Movie Ticket BookingBengaluru Movie Ticket BookingChennai Movie Ticket BookingHyderabad Movie Ticket BookingMumbai Movie Ticket BookingPune Movie Ticket BookingKolkata Movie Ticket BookingAhmedabad Movie Ticket BookingGurgaon Movie Ticket BookingChandigarh Movie Ticket BookingJaipur Movie Ticket BookingVizag Movie Ticket Booking
+Bus Ticket BookingBangalore to Hyderabad BusHyderabad to Bangalore BusBangalore to Chennai BusChennai to Bangalore BusHyderabad to Vijayawada BusIndore to Bhopal BusBangalore to Goa BusVijayawada to Hyderabad BusHyderabad to Guntur BusChennai to Coimbatore BusBangalore to Pune BusDelhi to Manali BusMumbai to Bangalore BusDelhi to Jaipur BusPune to Bangalore BusPune to Goa BusDelhi to Chandigarh Bus
+Flight Tickets BookingDomestic Flight TicketsInternational Flight TicketsBengaluru to Delhi Flight TicketsMumbai to Delhi Flight TicketsDelhi to Kolkata Flight TicketsAhmedabad to Mumbai Flight TicketsMumbai to Bengaluru Flight TicketsHyderabad to Delhi Flight TicketsDelhi to Goa Flight TicketsMumbai to Chennai Flight TicketsPune to Delhi Flight TicketsMumbai to Goa Flight TicketsBangalore to Mumbai Flight TicketsChennai to Mumbai Flight TicketsBangalore to Goa Flight TicketsPune to Bangalore Flight Tickets
+Train Ticket BookingTrain Running StatusPNR StatusRailway EnquirySeat AvailabilityTatkal Railway ReservationRailway Reservation CancellationIRCTC LoginDelhi Mumbai TrainsAhmedabad Mumbai TrainsDelhi Hyderabad TrainsMysore Bangalore TrainsChennai Bangalore TrainsAjmer Jaipur TrainsDelhi Bangalore Trains
+Upcoming MoviesHindiEnglishTeluguTamilMarathiBiographyDramaHistoryActionThrillerSportFantasyAnimationRomanticComedyAdventureHorrorMysteryScience and Fiction
+
+Bus Sitemap
+Paytm Checkin Flight Ticket Booking App (Android)
+Paytm Checkin Flight Ticket Booking App (iOS)
+Paytm Checkin Bus Ticket Booking App (Android)
+Paytm Checkin Bus Ticket Booking App (iOS)
+Paytm Checkin Train Ticket Booking App (Android)
+
+Paytm Checkin Train Ticket Booking App (iOS)
+Travel Blog
+
+Investments & Miscellaneous
+Mutual Fund InvestmentsInvest in Mututal FundsEquity FundsBalanced FundsDebt FundsELSS FundsInsta Redemption FundsInvest in NPSBest Mutual FundsSBI Mutual FundHDFC Mutual FundReliance Mutual FundL&T Mutual FundAxis Mutual FundUTI Mutual FundICICI Mutual FundKotak Mutual FundAditya Birla Mutual FundIDFC Mutual FundSundaram Mutual FundAxis Long Term Equity FundSBI Bluechip FundMirae Asset Emerging Bluechip FundReliance Small Cap FundHDFC Balanced FundKotak Standard Multicap FundL&T Emerging Business FundL&T India Value FundFranklin India Smaller Companies FundHDFC Midcap Opportunities Fund
+
+Fee Payment
+Google Play Recharge
+Train Tickets
+Paytm Service Agent
+Paytm Careers
+
+Invest in Mututal FundsEquity FundsBalanced FundsDebt FundsELSS FundsInsta Redemption FundsInvest in NPSBest Mutual FundsSBI Mutual FundHDFC Mutual FundReliance Mutual FundL&T Mutual FundAxis Mutual FundUTI Mutual FundICICI Mutual FundKotak Mutual FundAditya Birla Mutual FundIDFC Mutual FundSundaram Mutual FundAxis Long Term Equity FundSBI Bluechip FundMirae Asset Emerging Bluechip FundReliance Small Cap FundHDFC Balanced FundKotak Standard Multicap FundL&T Emerging Business FundL&T India Value FundFranklin India Smaller Companies FundHDFC Midcap Opportunities Fund
+
+Free Credit Score
+Investments App (Android)
+Investments App (iOS)
+Apply for Field Sales Executive Job
+Become a Paytm Ambassador
+
+Loans and Credit Cards
+Postpaid
+Credit CardsPaytm HDFC Bank Credit CardPaytm HDFC Bank Select Credit CardPaytm HDFC Bank Business Credit CardPaytm HDFC Bank Select Business Credit CardPaytm Citibank CardPaytm SBI Card
+
+Personal Loan
+Credit Report
+Loan & Credit Cards App (Android)
+Loan & Credit Cards App (iOS)
+
+Paytm HDFC Bank Credit CardPaytm HDFC Bank Select Credit CardPaytm HDFC Bank Business Credit CardPaytm HDFC Bank Select Business Credit CardPaytm Citibank CardPaytm SBI Card
+
+Financial Tools & Calculators
+EMI Calculator
+Personal Loan EMI Calculator
+Home Loan EMI Calculator
+Car Loan EMI Calculator
+IFSC Code Finder
+Financial Tools & Calculators
+
+Currency Converter
+List of Currencies
+Currency Converter Sitemap
+IFSC Code Sitemap
+Gold Rates
+Gold Rates Sitemap
+
+Income Tax Calculator
+HRA Calculator
+PPF Calculator
+Gratuity Calculator
+NPS Calculator
+Sukanya Samriddhi Yojana Calculator
+
+EPF Calculator
+APY Calculator
+Retirement Calculator
+SIP Calculator
+Mutual Fund Calculator
+Lumpsum Calculator
+
+SWP Calculator
+FD Calculator
+RD Calculator
+GST Calculator
+Compound Interest Calculator
+Simple Interest Calculator
+
+Educational Loan EMI Calculator
+Finance App (Android)
+Finance App (iOS)
+
+Paytm for Business
+Become a Merchant
+All-in-One QR
+Dynamic QR
+Paytm Soundbox
+Paytm Card Machine
+International Payment Solution
+
+POS Billing Software
+Payment Gateway
+Business App
+Contact Us
+
+© 2026 Paytm
+Follow Us
+
+Download Paytm App to Pay from anywhereDownload

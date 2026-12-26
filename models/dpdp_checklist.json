@@ -1,0 +1,97 @@
+[
+  {
+    "item": "What personal data is collected and why",
+    "provision": "Sec 5 notice; Rule 3",
+    "method": "ml",
+    "topics": [
+      "First Party Collection/Use"
+    ]
+  },
+  {
+    "item": "Who the data is shared with",
+    "provision": "Sec 11 right to information",
+    "method": "ml",
+    "topics": [
+      "Third Party Sharing/Collection"
+    ]
+  },
+  {
+    "item": "How to access, correct or erase your data",
+    "provision": "Sec 11, Sec 12",
+    "method": "ml",
+    "topics": [
+      "User Access, Edit and Deletion"
+    ]
+  },
+  {
+    "item": "Your choices and how to withdraw consent",
+    "provision": "Sec 6(4); Rule 3",
+    "method": "ml+rule",
+    "topics": [
+      "User Choice/Control"
+    ],
+    "phrases": [
+      "withdraw\\w* (your |the )?consent",
+      "opt[- ]out"
+    ]
+  },
+  {
+    "item": "How your data is kept secure",
+    "provision": "Sec 8(5)",
+    "method": "ml",
+    "topics": [
+      "Data Security"
+    ]
+  },
+  {
+    "item": "How long data is kept / when it is deleted",
+    "provision": "Sec 8(7)",
+    "method": "ml",
+    "topics": [
+      "Data Retention"
+    ]
+  },
+  {
+    "item": "Children's data and parental consent",
+    "provision": "Sec 9",
+    "method": "ml+rule",
+    "topics": [
+      "International and Specific Audiences"
+    ],
+    "phrases": [
+      "\\bchild(ren)?\\b",
+      "\\bminors?\\b",
+      "parent(al)? consent",
+      "under (the age of )?18"
+    ]
+  },
+  {
+    "item": "Grievance officer / contact person named",
+    "provision": "Sec 8(9), Sec 13",
+    "method": "rule",
+    "phrases": [
+      "grievance (redressal )?officer",
+      "data protection officer",
+      "\\bdpo\\b",
+      "grievance redressal"
+    ]
+  },
+  {
+    "item": "Right to complain to the Data Protection Board",
+    "provision": "Sec 5(1)(iii), Sec 27",
+    "method": "rule",
+    "phrases": [
+      "data protection board"
+    ]
+  },
+  {
+    "item": "Data breach notification",
+    "provision": "Sec 8(6)",
+    "method": "rule",
+    "phrases": [
+      "breach notification",
+      "\\bbreach\\b[^.]{0,300}\\b(notif\\w*|inform|informed|intimat\\w*)\\b",
+      "\\b(will|shall)\\s+(promptly\\s+)?(notify|inform|intimate)\\b[^.]{0,120}\\bbreach"
+    ]
+  }
+]

@@ -1,0 +1,15 @@
+_build/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+legal/
+papers/
+data/*.zip
+data/OPP-115/original_policies/
+data/OPP-115/pretty_print/
+data/OPP-115/pretty_print_uniquified/
+data/OPP-115/annotations/
+data/OPP-115/consolidation/threshold-0.5-overlap-similarity/
+data/OPP-115/consolidation/threshold-1.0-overlap-similarity/
+data/CLAUDETTE/ToS/OriginalTaggedDocuments/
+data/dark_patterns/

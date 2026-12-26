@@ -1,0 +1,174 @@
+"""TrustLens – checks Terms & Conditions for unfair clauses and privacy policies against India's DPDP law."""
+import json
+import os
+import sys
+
+import pandas as pd
+import plotly.express as px
+import streamlit as st
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+sys.path.append(os.path.join(ROOT, "src"))
+from trustlens import TYPE_NAMES, TYPE_PLAIN, TrustLens  # noqa: E402
+
+st.set_page_config(page_title="TrustLens", page_icon="🔍", layout="wide")
+
+
+@st.cache_resource
+def load_engine():
+    return TrustLens(os.path.join(ROOT, "models"))
+
+
+@st.cache_data
+def load_results():
+    res = os.path.join(ROOT, "data", "results")
+    return {
+        "scores": pd.read_csv(os.path.join(res, "indian_trust_scores.csv")),
+        "dpdp": pd.read_csv(os.path.join(res, "indian_dpdp_checklist.csv")),
+        "terms": pd.read_csv(os.path.join(res, "indian_terms_predictions.csv")),
+        "check": json.load(open(os.path.join(res, "manual_check_summary.json"))),
+        "sources": pd.read_csv(os.path.join(ROOT, "indian_apps", "sources.csv")),
+        "unfair_meta": json.load(open(os.path.join(ROOT, "models", "unfair_model_meta.json"))),
+        "privacy_meta": json.load(open(os.path.join(ROOT, "models", "privacy_topic_meta.json"))),
+    }
+
+
+def read_doc(rel_path):
+    with open(os.path.join(ROOT, rel_path), encoding="utf-8", errors="ignore") as f:
+        return "\n".join(f.read().split("\n")[3:])  # skip SOURCE/COLLECTED header
+
+
+tl, R = load_engine(), load_results()
+
+st.title("🔍 TrustLens")
+st.caption("Reads the fine print for you: unfair clauses in Terms & Conditions, and privacy gaps under India's DPDP Act 2023 / Rules 2025.")
+
+tab_check, tab_india, tab_how = st.tabs(["Check a document", "Indian apps dashboard", "How it works"])
+
+# ---------------- Tab 1: check a document ----------------
+with tab_check:
+    src = R["sources"]
+    apps = sorted(src["app"].unique())
+    c1, c2 = st.columns([1, 3])
+    choice = c1.selectbox("Start with", ["Paste my own text"] + [f"Sample: {a.title()}" for a in apps])
+    terms_default = privacy_default = ""
+    if choice.startswith("Sample: "):
+        app = choice.replace("Sample: ", "").lower()
+        rows = src[src.app == app].set_index("document")
+        terms_default = read_doc(rows.loc["terms", "file"])
+        privacy_default = read_doc(rows.loc["privacy", "file"])
+        c2.info(f"Loaded {app.title()}'s real documents (collected {rows.loc['terms', 'collected']}). "
+                f"Sources: {rows.loc['terms', 'source_url']} and {rows.loc['privacy', 'source_url']}")
+
+    a, b = st.columns(2)
+    terms_text = a.text_area("Terms & Conditions", terms_default, height=220, key=f"t_{choice}",
+                             placeholder="Paste the Terms of Use here")
+    privacy_text = b.text_area("Privacy Policy", privacy_default, height=220, key=f"p_{choice}",
+                               placeholder="Paste the Privacy Policy here")
+
+    if st.button("Check now", type="primary"):
+        if not terms_text.strip() and not privacy_text.strip():
+            st.warning("Paste at least one document first.")
+            st.stop()
+        with st.spinner("Reading the fine print..."):
+            out = tl.analyse(terms_text, privacy_text)
+        sents, dpdp = out["sentences"], out["dpdp"]
+
+        m1, m2, m3, m4 = st.columns(4)
+        if out["score"]:
+            m1.metric("Trust score", f"{out['score'][0]} / 100")
+        m2.metric("Sentences read", f"{len(sents):,}")
+        m3.metric("Unfair clauses", int(sents["unfair"].sum()) if len(sents) else 0,
+                  f"{out['unfair_share']:.1%} of sentences" if len(sents) else None, delta_color="off")
+        if dpdp is not None:
+            m4.metric("DPDP items covered", f"{out['dpdp_covered']} / {len(dpdp)}")
+        if out["score"]:
+            st.caption(f"Score = fairness {out['score'][1]} / 50 + privacy {out['score'][2]} / 50. "
+                       "A comparison guide, not legal advice.")
+
+        if len(sents):
+            st.subheader("Unfair clauses found")
+            flagged = sents[sents.unfair == 1].sort_values("proba", ascending=False)
+            if flagged.empty:
+                st.success("No unfair clauses found.")
+            else:
+                type_counts = flagged["types"].str.split(",").explode().map(TYPE_NAMES).value_counts()
+                st.plotly_chart(px.bar(type_counts, orientation="h", labels={"value": "Clauses", "index": ""},
+                                       height=280).update_layout(showlegend=False, margin=dict(t=10, b=10)),
+                                width="stretch")
+                show = st.slider("How many to show", 5, max(5, len(flagged)), min(15, len(flagged)))
+                for _, r in flagged.head(show).iterrows():
+                    codes = r["types"].split(",")
+                    names = ", ".join(TYPE_NAMES[c] for c in codes)
+                    with st.expander(f"⚠️ {names} · {r['proba']:.0%} sure — {r['text'][:110]}..."):
+                        st.write(r["text"])
+                        for c in codes:
+                            st.markdown(f"**In plain words:** {TYPE_PLAIN[c]}")
+
+        if dpdp is not None:
+            st.subheader("DPDP privacy checklist")
+            for _, r in dpdp.iterrows():
+                icon = "✅" if r["covered"] else "❌"
+                with st.expander(f"{icon} {r['item']}  ·  {r['provision']}"):
+                    if r["covered"]:
+                        st.write(f"Found by {r['found_by']}:")
+                        st.caption(r["evidence"])
+                    else:
+                        st.write("Not found in this policy.")
+
+# ---------------- Tab 2: Indian apps dashboard ----------------
+with tab_india:
+    sc, dp, terms = R["scores"], R["dpdp"], R["terms"]
+    st.subheader("12 Indian apps, 6 industries")
+    k1, k2, k3, k4 = st.columns(4)
+    k1.metric("Terms sentences read", f"{len(terms):,}")
+    k2.metric("Flagged unfair", f"{int(terms.unfair.sum()):,}", f"{terms.unfair.mean():.1%}", delta_color="off")
+    k3.metric("Best trust score", f"{sc.iloc[0].app.title()} ({sc.iloc[0].trust_score})")
+    k4.metric("Lowest trust score", f"{sc.iloc[-1].app.title()} ({sc.iloc[-1].trust_score})")
+
+    c1, c2 = st.columns(2)
+    long = sc.melt(id_vars=["app", "industry"], value_vars=["fairness_pts", "privacy_pts"],
+                   var_name="part", value_name="points")
+    long["part"] = long["part"].map({"fairness_pts": "Fairness", "privacy_pts": "Privacy (DPDP)"})
+    fig = px.bar(long, y="app", x="points", color="part", orientation="h", title="Trust score by app",
+                 category_orders={"app": sc.sort_values("trust_score", ascending=False).app.tolist()},
+                 color_discrete_map={"Fairness": "#2E86AB", "Privacy (DPDP)": "#4C9F70"})
+    c1.plotly_chart(fig.update_layout(xaxis_range=[0, 100], legend_title=""), width="stretch")
+
+    ind = sc.groupby("industry")[["trust_score", "unfair_share"]].mean().reset_index().sort_values("trust_score")
+    c2.plotly_chart(px.bar(ind, x="trust_score", y="industry", orientation="h", title="Average trust score by industry",
+                           text=ind["trust_score"].round(1)).update_layout(xaxis_range=[0, 100]),
+                    width="stretch")
+
+    types = terms[terms.unfair == 1].assign(t=lambda d: d["types"].str.split(",")).explode("t").reset_index(drop=True)
+    types["Type"] = types["t"].map(TYPE_NAMES)
+    mix = pd.crosstab(types["industry"], types["Type"], normalize="index").round(2)
+    st.plotly_chart(px.imshow(mix, text_auto=".0%", color_continuous_scale="Reds", aspect="auto",
+                              title="What kind of unfairness, by industry"), width="stretch")
+
+    matrix = dp.pivot_table(index="app", columns="item", values="covered")
+    matrix = matrix[[c["item"] for c in tl.checklist]]
+    st.plotly_chart(px.imshow(matrix, color_continuous_scale=["#D1495B", "#4C9F70"], aspect="auto", zmin=0, zmax=1,
+                              title="DPDP checklist: green = covered, red = missing").update_coloraxes(showscale=False),
+                    width="stretch")
+    st.dataframe(sc[["industry", "app", "trust_score", "unfair_share", "dpdp_covered"]], hide_index=True,
+                 width="stretch")
+
+# ---------------- Tab 3: how it works ----------------
+with tab_how:
+    um, pm, chk = R["unfair_meta"], R["privacy_meta"], R["check"]
+    st.markdown(f"""
+**1. Unfair clause model** – TF-IDF + Logistic Regression trained on the CLAUDETTE corpus (50 Terms of Service, 9,414 expert-labelled sentences, 8 unfair types).
+Tested on 10 unseen documents: **F1 {um['test_scores']['f1']}**, precision {um['test_scores']['precision']}, recall {um['test_scores']['recall']}.
+
+**2. Privacy topic model** – one-vs-rest Logistic Regression trained on OPP-115 (115 privacy policies labelled by law students).
+Tested on 23 unseen policies: **macro F1 {pm['test_macro_f1']}**; checklist agrees with the experts **{pm['policy_level_agreement']:.0%}** of the time.
+
+**3. DPDP checklist** – 10 items. 7 use the topic model; India-only items (grievance officer, Data Protection Board, breach notification) use transparent phrase rules, since no labelled Indian data exists.
+
+**4. Checked on Indian text (AI-labelled)** – 100 Indian clauses labelled and reviewed by AI: precision **{chk['precision']:.0%}**, estimated recall **{chk['recall_est']:.0%}**. The drop from the test score shows domain shift (EU/US training data vs Indian wording).
+
+**Trust score** = fairness (50 points, 0 at 25% unfair sentences) + privacy (5 points per DPDP item).
+
+**Limits:** word-based models miss context; the score is a guide, not legal advice. Next steps: label more Indian clauses, try Legal-BERT, add Hindi and regional-language policies.
+""")

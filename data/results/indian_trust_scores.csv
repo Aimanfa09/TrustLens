@@ -1,0 +1,13 @@
+industry,app,sentences,unfair,unfair_share,dpdp_covered,trust_score,fairness_pts,privacy_pts
+health,practo,714,59,0.083,10,83,33.4,50.0
+ecommerce,flipkart,917,65,0.071,8,76,35.8,40.0
+travel,makemytrip,928,65,0.07,8,76,36.0,40.0
+education,pw,119,4,0.034,6,73,43.2,30.0
+education,unacademy,319,32,0.1,8,70,30.0,40.0
+food,zomato,730,82,0.112,8,68,27.6,40.0
+ecommerce,myntra,331,28,0.085,7,68,33.0,35.0
+health,pharmeasy,404,49,0.121,8,66,25.8,40.0
+fintech,phonepe,163,20,0.123,8,65,25.4,40.0
+fintech,paytm,1886,203,0.108,7,63,28.4,35.0
+travel,ola,168,23,0.137,7,58,22.6,35.0
+food,swiggy,548,90,0.164,8,57,17.2,40.0

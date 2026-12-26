@@ -1,0 +1,68 @@
+{
+  "threshold": 0.6350222657198064,
+  "test_scores": {
+    "precision": 0.744,
+    "recall": 0.771,
+    "f1": 0.757,
+    "accuracy": 0.947
+  },
+  "cv_results": [
+    {
+      "model": "Baseline (always fair)",
+      "accuracy": 0.89,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.939,
+      "precision": 0.69,
+      "recall": 0.814,
+      "f1": 0.747
+    },
+    {
+      "model": "Linear SVM",
+      "accuracy": 0.942,
+      "precision": 0.714,
+      "recall": 0.79,
+      "f1": 0.75
+    },
+    {
+      "model": "Naive Bayes",
+      "accuracy": 0.944,
+      "precision": 0.84,
+      "recall": 0.612,
+      "f1": 0.708
+    },
+    {
+      "model": "Random Forest",
+      "accuracy": 0.937,
+      "precision": 0.705,
+      "recall": 0.73,
+      "f1": 0.717
+    }
+  ],
+  "test_docs": [
+    "Facebook",
+    "Instagram",
+    "LinkedIn",
+    "Oculus",
+    "Onavo",
+    "Skyscanner",
+    "Spotify",
+    "Uber",
+    "Yahoo",
+    "eBay"
+  ],
+  "types": [
+    "A",
+    "CH",
+    "CR",
+    "J",
+    "LAW",
+    "LTD",
+    "TER",
+    "USE"
+  ]
+}

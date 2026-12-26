@@ -1,0 +1,25 @@
+industry,app,document,file,words,source_url,collected
+ecommerce,flipkart,privacy,indian_apps/ecommerce/ecommerce_flipkart_privacy.txt,3630,https://www.flipkart.com/pages/privacypolicy,2026-12-09
+ecommerce,flipkart,terms,indian_apps/ecommerce/ecommerce_flipkart_terms.txt,25433,https://www.flipkart.com/pages/terms,2026-12-09
+ecommerce,myntra,privacy,indian_apps/ecommerce/ecommerce_myntra_privacy.txt,2834,https://www.myntra.com/privacypolicy,2026-12-09
+ecommerce,myntra,terms,indian_apps/ecommerce/ecommerce_myntra_terms.txt,9196,https://www.myntra.com/termsofuse,2026-12-09
+education,pw,privacy,indian_apps/education/education_pw_privacy.txt,2786,https://www.pw.live/privacy-policy,2026-12-09
+education,pw,terms,indian_apps/education/education_pw_terms.txt,3970,https://www.pw.live/terms-and-conditions,2026-12-09
+education,unacademy,privacy,indian_apps/education/education_unacademy_privacy.txt,8557,https://unacademy.com/privacy,2026-12-09
+education,unacademy,terms,indian_apps/education/education_unacademy_terms.txt,11136,https://unacademy.com/terms,2026-12-09
+fintech,paytm,privacy,indian_apps/fintech/fintech_paytm_privacy.txt,7017,https://paytm.com/company/privacy-policy,2026-12-09
+fintech,paytm,terms,indian_apps/fintech/fintech_paytm_terms.txt,54251,https://paytm.com/company/terms-and-conditions,2026-12-09
+fintech,phonepe,privacy,indian_apps/fintech/fintech_phonepe_privacy.txt,5719,https://www.phonepe.com/privacy-policy/,2026-12-09
+fintech,phonepe,terms,indian_apps/fintech/fintech_phonepe_terms.txt,5077,https://www.phonepe.com/terms-conditions/general,2026-12-09
+food,swiggy,privacy,indian_apps/food/food_swiggy_privacy.txt,3711,https://www.swiggy.com/privacy-policy,2026-12-09
+food,swiggy,terms,indian_apps/food/food_swiggy_terms.txt,18238,https://www.swiggy.com/terms-and-conditions,2026-12-09
+food,zomato,privacy,indian_apps/food/food_zomato_privacy.txt,7157,https://www.zomato.com/policies/privacy/,2026-12-09
+food,zomato,terms,indian_apps/food/food_zomato_terms.txt,23074,https://www.zomato.com/policies/terms-of-service/,2026-12-09
+health,pharmeasy,privacy,indian_apps/health/health_pharmeasy_privacy.txt,5239,https://pharmeasy.in/legal/privacy-policy,2026-12-09
+health,pharmeasy,terms,indian_apps/health/health_pharmeasy_terms.txt,12586,https://pharmeasy.in/legal/terms-and-conditions,2026-12-09
+health,practo,privacy,indian_apps/health/health_practo_privacy.txt,8211,https://www.practo.com/company/privacy,2026-12-09
+health,practo,terms,indian_apps/health/health_practo_terms.txt,18996,https://www.practo.com/company/terms,2026-12-09
+travel,makemytrip,privacy,indian_apps/travel/travel_makemytrip_privacy.txt,14242,https://www.makemytrip.com/legal/in/eng/privacy_policy.html,2026-12-09
+travel,makemytrip,terms,indian_apps/travel/travel_makemytrip_terms.txt,23498,https://www.makemytrip.com/legal/in/eng/user_agreement.html,2026-12-09
+travel,ola,privacy,indian_apps/travel/travel_ola_privacy.txt,4224,https://www.olacabs.com/tnc?doc=india-privacy-policy (document: https://olawebcdn.com/v1/docs/htmls/india-privacy-policy.html?v=1),2026-12-09
+travel,ola,terms,indian_apps/travel/travel_ola_terms.txt,4705,https://www.olacabs.com/tnc?doc=india-tnc-website (document: https://olawebcdn.com/v1/docs/htmls/india-tnc-website.html?v=1),2026-12-09

@@ -1,0 +1,33 @@
+{
+  "topics": [
+    "Data Retention",
+    "Data Security",
+    "First Party Collection/Use",
+    "International and Specific Audiences",
+    "Policy Change",
+    "Third Party Sharing/Collection",
+    "User Access, Edit and Deletion",
+    "User Choice/Control"
+  ],
+  "threshold": 0.45,
+  "test_macro_f1": 0.722,
+  "test_micro_f1": 0.743,
+  "policy_level_agreement": 0.957,
+  "cv_results": [
+    {
+      "model": "Logistic Regression",
+      "macro_f1": 0.706,
+      "micro_f1": 0.756
+    },
+    {
+      "model": "Linear SVM",
+      "macro_f1": 0.707,
+      "micro_f1": 0.759
+    },
+    {
+      "model": "Naive Bayes",
+      "macro_f1": 0.637,
+      "micro_f1": 0.728
+    }
+  ]
+}
