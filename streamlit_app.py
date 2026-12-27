@@ -23,6 +23,18 @@ from trustlens import (  # noqa: E402
 )
 
 st.set_page_config(page_title="TrustLens", page_icon="🔍", layout="wide")
+st.markdown(
+    """
+    <style>
+    .block-container { padding-top: 1.5rem; padding-bottom: 2rem; }
+    h1, h2, h3 { color: #1B365D; }
+    .tl-flow { background: #F4F7FA; border-left: 4px solid #2E86AB; padding: 8px 14px;
+               border-radius: 6px; margin-bottom: 12px; color: #1B365D; font-size: 0.95rem; }
+    @media (max-width: 640px) { .block-container { padding-left: 0.8rem; padding-right: 0.8rem; } }
+    </style>
+    """,
+    unsafe_allow_html=True,
+)
 
 
 @st.cache_resource
@@ -58,6 +70,7 @@ tab_check, tab_india, tab_how, tab_about = st.tabs(["Check a document", "Indian 
 
 # ---------------- Tab 1: check a document ----------------
 with tab_check:
+    st.markdown("<div class='tl-flow'><b>Flow:</b> 1. Add policy (paste, upload, link, or sample) &rarr; 2. Click <b>Check now</b> &rarr; 3. See summary, clauses &amp; download</div>", unsafe_allow_html=True)
     src = R["sources"]
     apps = sorted(src["app"].unique())
     c1, c2 = st.columns([1, 3])
@@ -171,9 +184,6 @@ with tab_check:
             st.markdown(f"### Risk Summary: {badge}")
             st.write("**Top 3 concerns:** " + " · ".join(concerns))
             st.caption(f"Rule used: {rule_txt}")
-            pdf_bytes = build_pdf_report(out, risk_level, concerns, rule_txt)
-            st.download_button("Download results as PDF", data=pdf_bytes,
-                               file_name="trustlens_report.pdf", mime="application/pdf")
 
         m1, m2, m3, m4 = st.columns(4)
         if out["score"]:
@@ -258,6 +268,11 @@ with tab_check:
                                        file_name="dpdp_gap_message.txt", mime="text/plain")
             else:
                 st.success("All 10 DPDP checklist items appear covered—no gap message needed.")
+
+        st.subheader("Download report")
+        pdf_bytes = build_pdf_report(out, risk_level, concerns, rule_txt)
+        st.download_button("Download results as PDF", data=pdf_bytes,
+                           file_name="trustlens_report.pdf", mime="application/pdf")
 
     st.divider()
     with st.expander("Compare two policies side-by-side"):
