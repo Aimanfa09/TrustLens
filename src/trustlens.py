@@ -195,3 +195,23 @@ def build_pdf_report(out, risk_level, concerns, rule_txt):
     pdf.set_font("Helvetica", "I", 8)
     pdf.multi_cell(w, 5, "Note: TrustLens is a reading aid, not legal advice, and a flag does not prove a company broke the law.", new_x="LMARGIN", new_y="NEXT")
     return bytes(pdf.output())
+
+
+def extract_uploaded_text(filename, raw_bytes):
+    """Extract plain text from PDF, DOCX, or TXT bytes in memory (no files saved)."""
+    import io
+
+    ext = os.path.splitext(filename.lower())[1]
+    if ext == ".txt":
+        return raw_bytes.decode("utf-8", errors="ignore")
+    if ext == ".pdf":
+        from pypdf import PdfReader
+
+        reader = PdfReader(io.BytesIO(raw_bytes))
+        return "\n".join(page.extract_text() or "" for page in reader.pages)
+    if ext == ".docx":
+        from docx import Document
+
+        doc = Document(io.BytesIO(raw_bytes))
+        return "\n".join(p.text for p in doc.paragraphs if p.text.strip())
+    raise ValueError(f"Unsupported file type: {ext}")

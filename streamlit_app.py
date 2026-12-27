@@ -10,7 +10,16 @@ import streamlit as st
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 sys.path.append(os.path.join(ROOT, "src"))
-from trustlens import TYPE_NAMES, TYPE_PLAIN, TYPE_WHY, TrustLens, build_pdf_report, keep_real_lines, split_sentences  # noqa: E402
+from trustlens import (  # noqa: E402
+    TYPE_NAMES,
+    TYPE_PLAIN,
+    TYPE_WHY,
+    TrustLens,
+    build_pdf_report,
+    extract_uploaded_text,
+    keep_real_lines,
+    split_sentences,
+)
 
 st.set_page_config(page_title="TrustLens", page_icon="🔍", layout="wide")
 
@@ -62,9 +71,24 @@ with tab_check:
                 f"Sources: {rows.loc['terms', 'source_url']} and {rows.loc['privacy', 'source_url']}")
 
     a, b = st.columns(2)
-    terms_text = a.text_area("Terms & Conditions", terms_default, height=220, key=f"t_{choice}",
+    up_terms = a.file_uploader("Upload Terms (PDF, DOCX, TXT)", type=["pdf", "docx", "txt"], key="up_t")
+    up_priv = b.file_uploader("Upload Privacy Policy (PDF, DOCX, TXT)", type=["pdf", "docx", "txt"], key="up_p")
+    if up_terms is not None:
+        try:
+            terms_default = extract_uploaded_text(up_terms.name, up_terms.getvalue())
+        except Exception as e:
+            a.error(f"Could not read {up_terms.name}: {e}")
+    if up_priv is not None:
+        try:
+            privacy_default = extract_uploaded_text(up_priv.name, up_priv.getvalue())
+        except Exception as e:
+            b.error(f"Could not read {up_priv.name}: {e}")
+
+    terms_text = a.text_area("Terms & Conditions", terms_default, height=220,
+                             key=f"t_{choice}_{up_terms.name if up_terms else ''}",
                              placeholder="Paste the Terms of Use here")
-    privacy_text = b.text_area("Privacy Policy", privacy_default, height=220, key=f"p_{choice}",
+    privacy_text = b.text_area("Privacy Policy", privacy_default, height=220,
+                               key=f"p_{choice}_{up_priv.name if up_priv else ''}",
                                placeholder="Paste the Privacy Policy here")
 
     if st.button("Check now", type="primary"):

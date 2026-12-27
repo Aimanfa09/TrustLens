@@ -8,3 +8,5 @@ joblib==1.6.0
 matplotlib
 seaborn
 fpdf2
+pypdf
+python-docx
