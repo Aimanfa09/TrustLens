@@ -9,7 +9,7 @@ import streamlit as st
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 sys.path.append(os.path.join(ROOT, "src"))
-from trustlens import TYPE_NAMES, TYPE_PLAIN, TrustLens  # noqa: E402
+from trustlens import TYPE_NAMES, TYPE_PLAIN, TrustLens, keep_real_lines, split_sentences  # noqa: E402
 
 st.set_page_config(page_title="TrustLens", page_icon="🔍", layout="wide")
 
@@ -70,9 +70,21 @@ with tab_check:
         if not terms_text.strip() and not privacy_text.strip():
             st.warning("Paste at least one document first.")
             st.stop()
-        with st.spinner("Reading the fine print..."):
-            out = tl.analyse(terms_text, privacy_text)
-        sents, dpdp = out["sentences"], out["dpdp"]
+        status_box = st.info("Your terms and policies are being analysed. Please wait a few seconds...")
+        prog = st.progress(10, text="Preparing text...")
+        sents_in = split_sentences(keep_real_lines(terms_text)) if terms_text else []
+        paras_in = keep_real_lines(privacy_text) if privacy_text else []
+        prog.progress(40, text="Checking Terms & Conditions for unfair clauses...")
+        sents = tl.find_unfair(sents_in)
+        prog.progress(75, text="Checking Privacy Policy against DPDP checklist...")
+        dpdp = tl.check_dpdp(paras_in) if paras_in else None
+        prog.progress(95, text="Calculating Trust Score...")
+        share = sents["unfair"].mean() if len(sents) else 0.0
+        covered = int(dpdp["covered"].sum()) if dpdp is not None else 0
+        score = tl.trust_score(share, covered) if dpdp is not None else None
+        out = {"sentences": sents, "dpdp": dpdp, "unfair_share": share, "dpdp_covered": covered, "score": score}
+        prog.empty()
+        status_box.empty()
 
         m1, m2, m3, m4 = st.columns(4)
         if out["score"]:
