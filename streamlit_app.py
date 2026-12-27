@@ -146,18 +146,28 @@ with tab_check:
                 st.success("No unfair clauses found.")
             else:
                 type_counts = flagged["types"].str.split(",").explode().map(TYPE_NAMES).value_counts()
-                st.plotly_chart(px.bar(type_counts, orientation="h", labels={"value": "Clauses", "index": ""},
+                selected_types = st.multiselect("Filter by risk type", options=list(type_counts.index),
+                                                default=list(type_counts.index))
+                filtered = flagged[flagged["types"].apply(
+                    lambda s: any(TYPE_NAMES[c] in selected_types for c in s.split(","))
+                )] if selected_types else flagged.iloc[0:0]
+                filt_counts = (filtered["types"].str.split(",").explode().map(TYPE_NAMES).value_counts()
+                               if len(filtered) else type_counts.iloc[0:0])
+                st.plotly_chart(px.bar(filt_counts, orientation="h", labels={"value": "Clauses", "index": ""},
                                        height=280).update_layout(showlegend=False, margin=dict(t=10, b=10)),
                                 width="stretch")
-                show = st.slider("How many to show", 5, max(5, len(flagged)), min(15, len(flagged)))
-                for _, r in flagged.head(show).iterrows():
-                    codes = r["types"].split(",")
-                    names = ", ".join(TYPE_NAMES[c] for c in codes)
-                    with st.expander(f"⚠️ {names} · {r['proba']:.0%} sure — {r['text'][:110]}..."):
-                        st.write(r["text"])
-                        for c in codes:
-                            st.markdown(f"**In plain words:** {TYPE_PLAIN[c]}")
-                            st.markdown(f"**Why it matters:** {TYPE_WHY[c]}")
+                if filtered.empty:
+                    st.info("No clauses match the selected risk types.")
+                else:
+                    show = st.slider("How many to show", 1, max(1, len(filtered)), min(15, len(filtered)))
+                    for _, r in filtered.head(show).iterrows():
+                        codes = r["types"].split(",")
+                        names = ", ".join(TYPE_NAMES[c] for c in codes)
+                        with st.expander(f"⚠️ {names} · {r['proba']:.0%} sure — {r['text'][:110]}..."):
+                            st.write(r["text"])
+                            for c in codes:
+                                st.markdown(f"**In plain words:** {TYPE_PLAIN[c]}")
+                                st.markdown(f"**Why it matters:** {TYPE_WHY[c]}")
                 with st.expander("View full Terms with risky sentences highlighted"):
                     parts = []
                     for _, r in sents.iterrows():
