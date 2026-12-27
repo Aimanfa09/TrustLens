@@ -241,6 +241,24 @@ with tab_check:
                     else:
                         st.write("Not found in this policy.")
 
+            missing_dpdp = dpdp[~dpdp["covered"]]
+            if not missing_dpdp.empty:
+                gap_lines = "\n".join(f"- {r['item']} ({r['provision']})" for _, r in missing_dpdp.iterrows())
+                draft_msg = (
+                    "Subject: Query regarding Privacy Notice alignment with India's DPDP Act, 2023\n\n"
+                    "Dear Privacy / Grievance Officer,\n\n"
+                    "I reviewed your Privacy Policy and noticed the following points under the Digital Personal Data Protection Act, 2023 / DPDP Rules, 2025 were not clearly visible:\n\n"
+                    f"{gap_lines}\n\n"
+                    "Could you please clarify where these rights and details are covered, or share an updated notice?\n\n"
+                    "Thank you,\n[Your Name]"
+                )
+                with st.expander("Draft message to the company about DPDP gaps"):
+                    st.text_area("Copy or edit before sending", draft_msg, height=220, key="dpdp_draft_msg")
+                    st.download_button("Download draft message (.txt)", data=draft_msg,
+                                       file_name="dpdp_gap_message.txt", mime="text/plain")
+            else:
+                st.success("All 10 DPDP checklist items appear covered—no gap message needed.")
+
     st.divider()
     with st.expander("Compare two policies side-by-side"):
         ca, cb = st.columns(2)
