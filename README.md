@@ -20,7 +20,7 @@ Every app user clicks *"I agree"* without reading. Reading the terms and privacy
 | 2. Unfair clause model | TF-IDF (word pairs, custom stopwords) + Logistic Regression; 4 models compared with 5-fold CV grouped by document; tuned threshold; 8-type multi-label model | **F1 0.76** on 10 unseen documents |
 | 3. Privacy topic model + DPDP checklist | One-vs-rest Logistic Regression on 8 privacy topics; 10-item DPDP checklist (7 model-based, 3 transparent phrase rules for India-only items) | **Macro F1 0.72**; checklist agrees with experts **96%** of the time |
 | 4. Indian apps | Both models run on 12 apps; 100 clauses labelled and reviewed by AI | Precision **74%**, estimated recall **37%** (domain shift) |
-| 5. App | Streamlit: paste any document or pick a sample app → trust score, unfair clauses in plain words, DPDP checklist with evidence | [Live app](https://trustlens-zdhj.onrender.com) (`streamlit_app.py`) |
+| 5. App | Streamlit: paste, upload (PDF/DOCX/TXT), fetch link, or pick a sample app → risk summary, unfair clauses + highlights, DPDP checklist, PDF export, side-by-side compare, and DPDP gap email draft | [Live app](https://trustlens-zdhj.onrender.com) (`streamlit_app.py`) |
 
 ## Key findings (12 Indian apps)
 
