@@ -9,7 +9,7 @@ import streamlit as st
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 sys.path.append(os.path.join(ROOT, "src"))
-from trustlens import TYPE_NAMES, TYPE_PLAIN, TrustLens, keep_real_lines, split_sentences  # noqa: E402
+from trustlens import TYPE_NAMES, TYPE_PLAIN, TYPE_WHY, TrustLens, keep_real_lines, split_sentences  # noqa: E402
 
 st.set_page_config(page_title="TrustLens", page_icon="🔍", layout="wide")
 
@@ -153,6 +153,7 @@ with tab_check:
                         st.write(r["text"])
                         for c in codes:
                             st.markdown(f"**In plain words:** {TYPE_PLAIN[c]}")
+                            st.markdown(f"**Why it matters:** {TYPE_WHY[c]}")
 
         if dpdp is not None:
             st.subheader("DPDP privacy checklist")

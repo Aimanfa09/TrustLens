@@ -30,6 +30,17 @@ TYPE_PLAIN = {
     "USE": "Just using the app counts as agreeing to everything.",
 }
 
+TYPE_WHY = {
+    "A": "Arbitration can be costly and removes your right to sue in a public court or join a group claim.",
+    "CH": "Prices or rules can change after you sign up, leaving you bound unless you stop using the app.",
+    "CR": "Your posts, reviews, or files can vanish without warning or a fair chance to appeal.",
+    "J": "Fighting a dispute in another city or country makes legal action too expensive for most users.",
+    "LAW": "Foreign laws may give you weaker consumer protections than Indian law.",
+    "LTD": "If you lose money or data due to the app's mistake, you may not be able to recover damages.",
+    "TER": "You could lose access to your account, wallet, or history without an explanation.",
+    "USE": "You are treated as bound by long rules even if you never saw a clear 'I agree' checkbox.",
+}
+
 
 def clean_text(s):
     """Same cleaning used for training data (Notebook 01)."""
