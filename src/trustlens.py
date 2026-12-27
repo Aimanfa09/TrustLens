@@ -145,3 +145,53 @@ class TrustLens:
         covered = int(dpdp["covered"].sum()) if dpdp is not None else 0
         score = self.trust_score(share, covered) if dpdp is not None else None
         return {"sentences": unfair, "dpdp": dpdp, "unfair_share": share, "dpdp_covered": covered, "score": score}
+
+
+def _pdf_safe(s):
+    return str(s).encode("latin-1", "replace").decode("latin-1")
+
+
+def build_pdf_report(out, risk_level, concerns, rule_txt):
+    """Build a concise PDF summary of TrustLens analysis results."""
+    from fpdf import FPDF
+
+    pdf = FPDF()
+    pdf.set_auto_page_break(auto=True, margin=15)
+    pdf.add_page()
+    w = pdf.epw
+    pdf.set_font("Helvetica", "B", 16)
+    pdf.multi_cell(w, 10, "TrustLens Analysis Report", new_x="LMARGIN", new_y="NEXT")
+    pdf.set_font("Helvetica", "", 10)
+    pdf.multi_cell(w, 6, _pdf_safe(f"Risk Level: {risk_level} RISK ({rule_txt})"), new_x="LMARGIN", new_y="NEXT")
+    pdf.multi_cell(w, 6, _pdf_safe("Top Concerns: " + " | ".join(concerns)), new_x="LMARGIN", new_y="NEXT")
+    if out["score"]:
+        pdf.multi_cell(w, 7, _pdf_safe(f"Trust Score: {out['score'][0]}/100 (Fairness {out['score'][1]}/50 + Privacy {out['score'][2]}/50)"), new_x="LMARGIN", new_y="NEXT")
+    sents, dpdp = out["sentences"], out["dpdp"]
+    if len(sents):
+        pdf.multi_cell(w, 7, _pdf_safe(f"Terms: {int(sents['unfair'].sum())} unfair out of {len(sents)} sentences ({out['unfair_share']:.1%})"), new_x="LMARGIN", new_y="NEXT")
+        flagged = sents[sents.unfair == 1].sort_values("proba", ascending=False).head(15)
+        if not flagged.empty:
+            pdf.ln(3)
+            pdf.set_font("Helvetica", "B", 12)
+            pdf.multi_cell(w, 8, "Top Flagged Clauses", new_x="LMARGIN", new_y="NEXT")
+            pdf.set_font("Helvetica", "", 9)
+            for i, (_, r) in enumerate(flagged.iterrows(), 1):
+                codes = r["types"].split(",")
+                names = ", ".join(TYPE_NAMES[c] for c in codes)
+                pdf.set_font("Helvetica", "B", 9)
+                pdf.multi_cell(w, 5, _pdf_safe(f"{i}. [{names} - {r['proba']:.0%}] {r['text'][:220]}"), new_x="LMARGIN", new_y="NEXT")
+                pdf.set_font("Helvetica", "", 9)
+                for c in codes:
+                    pdf.multi_cell(w, 5, _pdf_safe(f"   Plain words: {TYPE_PLAIN[c]} Why it matters: {TYPE_WHY[c]}"), new_x="LMARGIN", new_y="NEXT")
+    if dpdp is not None:
+        pdf.ln(3)
+        pdf.set_font("Helvetica", "B", 12)
+        pdf.multi_cell(w, 8, _pdf_safe(f"DPDP Checklist ({out['dpdp_covered']}/{len(dpdp)} covered)"), new_x="LMARGIN", new_y="NEXT")
+        pdf.set_font("Helvetica", "", 9)
+        for _, r in dpdp.iterrows():
+            mark = "[Covered]" if r["covered"] else "[Missing]"
+            pdf.multi_cell(w, 5, _pdf_safe(f"{mark} {r['item']} ({r['provision']})"), new_x="LMARGIN", new_y="NEXT")
+    pdf.ln(4)
+    pdf.set_font("Helvetica", "I", 8)
+    pdf.multi_cell(w, 5, "Note: TrustLens is a reading aid, not legal advice, and a flag does not prove a company broke the law.", new_x="LMARGIN", new_y="NEXT")
+    return bytes(pdf.output())

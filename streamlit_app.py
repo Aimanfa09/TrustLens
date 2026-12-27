@@ -9,7 +9,7 @@ import streamlit as st
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 sys.path.append(os.path.join(ROOT, "src"))
-from trustlens import TYPE_NAMES, TYPE_PLAIN, TYPE_WHY, TrustLens, keep_real_lines, split_sentences  # noqa: E402
+from trustlens import TYPE_NAMES, TYPE_PLAIN, TYPE_WHY, TrustLens, build_pdf_report, keep_real_lines, split_sentences  # noqa: E402
 
 st.set_page_config(page_title="TrustLens", page_icon="🔍", layout="wide")
 
@@ -122,6 +122,9 @@ with tab_check:
             st.markdown(f"### Risk Summary: {badge}")
             st.write("**Top 3 concerns:** " + " · ".join(concerns))
             st.caption(f"Rule used: {rule_txt}")
+            pdf_bytes = build_pdf_report(out, risk_level, concerns, rule_txt)
+            st.download_button("Download results as PDF", data=pdf_bytes,
+                               file_name="trustlens_report.pdf", mime="application/pdf")
 
         m1, m2, m3, m4 = st.columns(4)
         if out["score"]:
