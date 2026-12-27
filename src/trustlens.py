@@ -215,3 +215,57 @@ def extract_uploaded_text(filename, raw_bytes):
         doc = Document(io.BytesIO(raw_bytes))
         return "\n".join(p.text for p in doc.paragraphs if p.text.strip())
     raise ValueError(f"Unsupported file type: {ext}")
+
+
+def fetch_policy_url(url, timeout=12):
+    """Fetch a public policy URL and extract readable text, or raise a clear message if blocked."""
+    from html.parser import HTMLParser
+    import requests
+
+    url = (url or "").strip()
+    if not url.startswith(("http://", "https://")):
+        raise ValueError("Please enter a valid link starting with http:// or https://")
+
+    headers = {"User-Agent": "Mozilla/5.0 (compatible; TrustLens/1.0; +https://github.com/Aimanfa09/TrustLens)"}
+    try:
+        resp = requests.get(url, headers=headers, timeout=timeout)
+    except requests.RequestException as e:
+        raise RuntimeError(f"Could not reach this link ({e}). Please paste the text or upload a file instead.")
+
+    if resp.status_code in (401, 403, 429):
+        raise RuntimeError(f"This website blocked automated access (HTTP {resp.status_code}). Please copy and paste the policy text or upload a PDF/TXT instead.")
+    if resp.status_code >= 400:
+        raise RuntimeError(f"Could not load page (HTTP {resp.status_code}). Please check the link or paste the text.")
+
+    ctype = resp.headers.get("content-type", "").lower()
+    if "pdf" in ctype or url.lower().split("?")[0].endswith(".pdf"):
+        return extract_uploaded_text("policy.pdf", resp.content)
+    if "text/plain" in ctype:
+        return resp.text
+
+    class _TextExtractor(HTMLParser):
+        def __init__(self):
+            super().__init__()
+            self.skip = 0
+            self.parts = []
+
+        def handle_starttag(self, tag, attrs):
+            if tag in ("script", "style", "noscript", "svg"):
+                self.skip += 1
+            elif tag in ("p", "li", "div", "br", "h1", "h2", "h3", "h4", "tr"):
+                self.parts.append("\n")
+
+        def handle_endtag(self, tag):
+            if tag in ("script", "style", "noscript", "svg") and self.skip > 0:
+                self.skip -= 1
+
+        def handle_data(self, data):
+            if self.skip == 0 and data.strip():
+                self.parts.append(data.strip() + " ")
+
+    parser = _TextExtractor()
+    parser.feed(resp.text)
+    text = re.sub(r"\n{2,}", "\n", "".join(parser.parts)).strip()
+    if len(text.split()) < 30 or "enable javascript" in text.lower() or "cf-browser-verification" in resp.text.lower():
+        raise RuntimeError("This page appears to block automated reading or requires JavaScript. Please paste the policy text or upload a PDF/TXT instead.")
+    return text

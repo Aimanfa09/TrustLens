@@ -17,6 +17,7 @@ from trustlens import (  # noqa: E402
     TrustLens,
     build_pdf_report,
     extract_uploaded_text,
+    fetch_policy_url,
     keep_real_lines,
     split_sentences,
 )
@@ -71,6 +72,25 @@ with tab_check:
                 f"Sources: {rows.loc['terms', 'source_url']} and {rows.loc['privacy', 'source_url']}")
 
     a, b = st.columns(2)
+    url_terms = a.text_input("Or paste Terms link (optional)", placeholder="https://example.com/terms", key="url_t")
+    if a.button("Fetch Terms link", key="btn_ut") and url_terms.strip():
+        try:
+            st.session_state["fetched_terms"] = fetch_policy_url(url_terms)
+            a.success("Terms fetched from link.")
+        except Exception as e:
+            a.warning(str(e))
+    url_priv = b.text_input("Or paste Privacy Policy link (optional)", placeholder="https://example.com/privacy", key="url_p")
+    if b.button("Fetch Privacy link", key="btn_up") and url_priv.strip():
+        try:
+            st.session_state["fetched_priv"] = fetch_policy_url(url_priv)
+            b.success("Privacy Policy fetched from link.")
+        except Exception as e:
+            b.warning(str(e))
+
+    if choice.startswith("Sample: "):
+        st.session_state.pop("fetched_terms", None)
+        st.session_state.pop("fetched_priv", None)
+
     up_terms = a.file_uploader("Upload Terms (PDF, DOCX, TXT)", type=["pdf", "docx", "txt"], key="up_t")
     up_priv = b.file_uploader("Upload Privacy Policy (PDF, DOCX, TXT)", type=["pdf", "docx", "txt"], key="up_p")
     if up_terms is not None:
@@ -78,17 +98,21 @@ with tab_check:
             terms_default = extract_uploaded_text(up_terms.name, up_terms.getvalue())
         except Exception as e:
             a.error(f"Could not read {up_terms.name}: {e}")
+    elif "fetched_terms" in st.session_state:
+        terms_default = st.session_state["fetched_terms"]
     if up_priv is not None:
         try:
             privacy_default = extract_uploaded_text(up_priv.name, up_priv.getvalue())
         except Exception as e:
             b.error(f"Could not read {up_priv.name}: {e}")
+    elif "fetched_priv" in st.session_state:
+        privacy_default = st.session_state["fetched_priv"]
 
     terms_text = a.text_area("Terms & Conditions", terms_default, height=220,
-                             key=f"t_{choice}_{up_terms.name if up_terms else ''}",
+                             key=f"t_{choice}_{up_terms.name if up_terms else ''}_{len(st.session_state.get('fetched_terms', ''))}",
                              placeholder="Paste the Terms of Use here")
     privacy_text = b.text_area("Privacy Policy", privacy_default, height=220,
-                               key=f"p_{choice}_{up_priv.name if up_priv else ''}",
+                               key=f"p_{choice}_{up_priv.name if up_priv else ''}_{len(st.session_state.get('fetched_priv', ''))}",
                                placeholder="Paste the Privacy Policy here")
 
     if st.button("Check now", type="primary"):
