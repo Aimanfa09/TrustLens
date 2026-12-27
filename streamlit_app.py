@@ -1,4 +1,5 @@
 """TrustLens – checks Terms & Conditions for unfair clauses and privacy policies against India's DPDP law."""
+import html
 import json
 import os
 import sys
@@ -157,6 +158,19 @@ with tab_check:
                         for c in codes:
                             st.markdown(f"**In plain words:** {TYPE_PLAIN[c]}")
                             st.markdown(f"**Why it matters:** {TYPE_WHY[c]}")
+                with st.expander("View full Terms with risky sentences highlighted"):
+                    parts = []
+                    for _, r in sents.iterrows():
+                        txt = html.escape(r["text"])
+                        if r["unfair"] == 1:
+                            lbl = html.escape(", ".join(TYPE_NAMES[c] for c in r["types"].split(",")))
+                            parts.append(f"<mark style='background:#fde2e1;padding:2px 4px;border-radius:3px;'><b>[{lbl}]</b> {txt}</mark>")
+                        else:
+                            parts.append(txt)
+                    st.markdown(
+                        f"<div style='max-height:360px;overflow-y:auto;padding:12px;border:1px solid #ddd;border-radius:6px;line-height:1.6;'>{' '.join(parts)}</div>",
+                        unsafe_allow_html=True,
+                    )
 
         if dpdp is not None:
             st.subheader("DPDP privacy checklist")
