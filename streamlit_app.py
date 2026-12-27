@@ -83,8 +83,45 @@ with tab_check:
         covered = int(dpdp["covered"].sum()) if dpdp is not None else 0
         score = tl.trust_score(share, covered) if dpdp is not None else None
         out = {"sentences": sents, "dpdp": dpdp, "unfair_share": share, "dpdp_covered": covered, "score": score}
+        st.session_state["last_result"] = out
+        st.session_state["last_terms"] = terms_text
+        st.session_state["last_privacy"] = privacy_text
         prog.empty()
         status_box.empty()
+
+    if "last_result" in st.session_state:
+        out = st.session_state["last_result"]
+        sents, dpdp = out["sentences"], out["dpdp"]
+
+        # Feature 1: Risk summary card (High / Medium / Low, top 3 concerns, rule used)
+        if out["score"]:
+            sc_val = out["score"][0]
+            risk_level = "HIGH" if sc_val < 60 else ("MEDIUM" if sc_val < 75 else "LOW")
+            rule_txt = "Trust Score < 60 = High, 60–74 = Medium, 75+ = Low"
+        elif len(sents):
+            sh = out["unfair_share"]
+            risk_level = "HIGH" if sh >= 0.15 else ("MEDIUM" if sh >= 0.08 else "LOW")
+            rule_txt = "Unfair share ≥ 15% = High, 8–14.9% = Medium, < 8% = Low"
+        else:
+            cov = out["dpdp_covered"]
+            risk_level = "HIGH" if cov < 5 else ("MEDIUM" if cov < 8 else "LOW")
+            rule_txt = "DPDP items < 5 = High, 5–7 = Medium, 8–10 = Low"
+
+        concerns = []
+        if len(sents) and sents["unfair"].sum() > 0:
+            top_t = sents[sents.unfair == 1]["types"].str.split(",").explode().map(TYPE_NAMES).value_counts().head(3)
+            concerns.extend([f"{k} ({v} clauses)" for k, v in top_t.items()])
+        if dpdp is not None:
+            missing = dpdp[~dpdp["covered"]]["item"].tolist()
+            if missing:
+                concerns.append("Missing DPDP: " + ", ".join(missing[:3]))
+        concerns = concerns[:3] or ["No major unfairness or DPDP gaps detected"]
+
+        with st.container(border=True):
+            badge = {"HIGH": "🔴 HIGH RISK", "MEDIUM": "🟠 MEDIUM RISK", "LOW": "🟢 LOW RISK"}[risk_level]
+            st.markdown(f"### Risk Summary: {badge}")
+            st.write("**Top 3 concerns:** " + " · ".join(concerns))
+            st.caption(f"Rule used: {rule_txt}")
 
         m1, m2, m3, m4 = st.columns(4)
         if out["score"]:
