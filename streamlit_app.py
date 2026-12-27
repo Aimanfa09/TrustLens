@@ -241,6 +241,51 @@ with tab_check:
                     else:
                         st.write("Not found in this policy.")
 
+    st.divider()
+    with st.expander("Compare two policies side-by-side"):
+        ca, cb = st.columns(2)
+        app_opts = [f"Sample: {a.title()}" for a in apps] + ["Paste custom text"]
+        pick_a = ca.selectbox("Policy A", app_opts, index=0, key="cmp_a")
+        pick_b = cb.selectbox("Policy B", app_opts, index=min(1, len(app_opts) - 1), key="cmp_b")
+
+        def _get_pair(pick, col, k):
+            if pick.startswith("Sample: "):
+                nm = pick.replace("Sample: ", "").lower()
+                rows = src[src.app == nm].set_index("document")
+                return read_doc(rows.loc["terms", "file"]), read_doc(rows.loc["privacy", "file"]), nm.title()
+            t = col.text_area(f"Terms ({k})", height=120, key=f"cmp_t_{k}")
+            p = col.text_area(f"Privacy ({k})", height=120, key=f"cmp_p_{k}")
+            return t, p, f"Policy {k}"
+
+        ta, pa, la = _get_pair(pick_a, ca, "A")
+        tb, pb, lb = _get_pair(pick_b, cb, "B")
+        if st.button("Compare policies", key="btn_cmp"):
+            if not (ta.strip() or pa.strip()) or not (tb.strip() or pb.strip()):
+                st.warning("Provide text for both Policy A and Policy B.")
+            else:
+                ra = tl.analyse(ta, pa)
+                rb = tl.analyse(tb, pb)
+                c1, c2 = st.columns(2)
+                c1.markdown(f"**{la}**")
+                if ra["score"]:
+                    c1.metric("Trust score", f"{ra['score'][0]} / 100")
+                c1.metric("Unfair share", f"{ra['unfair_share']:.1%}" if len(ra["sentences"]) else "N/A")
+                c1.metric("DPDP covered", f"{ra['dpdp_covered']} / 10" if ra["dpdp"] is not None else "N/A")
+
+                c2.markdown(f"**{lb}**")
+                if rb["score"]:
+                    c2.metric("Trust score", f"{rb['score'][0]} / 100")
+                c2.metric("Unfair share", f"{rb['unfair_share']:.1%}" if len(rb["sentences"]) else "N/A")
+                c2.metric("DPDP covered", f"{rb['dpdp_covered']} / 10" if rb["dpdp"] is not None else "N/A")
+
+                if ra["dpdp"] is not None and rb["dpdp"] is not None:
+                    cmp_df = pd.DataFrame({
+                        "DPDP Item": ra["dpdp"]["item"],
+                        la: ra["dpdp"]["covered"].map({True: "✅", False: "❌"}),
+                        lb: rb["dpdp"]["covered"].map({True: "✅", False: "❌"}),
+                    })
+                    st.dataframe(cmp_df, hide_index=True, width="stretch")
+
 # ---------------- Tab 2: Indian apps dashboard ----------------
 with tab_india:
     sc, dp, terms = R["scores"], R["dpdp"], R["terms"]
