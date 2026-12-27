@@ -43,7 +43,7 @@ tl, R = load_engine(), load_results()
 st.title("🔍 TrustLens")
 st.caption("Reads the fine print for you: unfair clauses in Terms & Conditions, and privacy gaps under India's DPDP Act 2023 / Rules 2025.")
 
-tab_check, tab_india, tab_how = st.tabs(["Check a document", "Indian apps dashboard", "How it works"])
+tab_check, tab_india, tab_how, tab_about = st.tabs(["Check a document", "Indian apps dashboard", "How it works", "About TrustLens"])
 
 # ---------------- Tab 1: check a document ----------------
 with tab_check:
@@ -184,3 +184,35 @@ Tested on 23 unseen policies: **macro F1 {pm['test_macro_f1']}**; checklist agre
 
 **Limits:** word-based models miss context; the score is a guide, not legal advice. Next steps: label more Indian clauses, try Legal-BERT, add Hindi and regional-language policies.
 """)
+
+# ---------------- Tab 4: About TrustLens ----------------
+with tab_about:
+    st.subheader("The problem")
+    st.info(
+        "We click **\"I agree\"** in seconds, because terms and privacy policies are long and full of legal words. "
+        "In a **2019 CUTS International survey** of **2,160 people** in six Indian states, only **11%** said they read privacy policies. "
+        "So people may give away data, money, or rights without knowing it."
+    )
+    st.success(
+        "**The solution — TrustLens:** Paste a policy or Terms & Conditions (or pick a sample Indian app) and click **Check now**. "
+        "TrustLens points out possibly unfair clauses in simple words and checks the privacy policy against 10 DPDP Act points before you accept."
+    )
+    c1, c2 = st.columns(2)
+    with c1:
+        with st.container(border=True):
+            st.markdown("**What are Terms and Conditions?**")
+            st.write("The rules you agree to when using an app: what you can do, what the company can do, payments, refunds, account closure, and disputes.")
+        with st.container(border=True):
+            st.markdown("**Why read before accepting?**")
+            st.write("Clicking \"I agree\" can mean accepting data sharing, automatic charges, changes without clear notice, or limits on your right to complain.")
+    with c2:
+        with st.container(border=True):
+            st.markdown("**What is a Privacy Policy?**")
+            st.write("It explains what personal data a company collects, why, who it is shared with, how long it is kept, and what choices you have.")
+        with st.container(border=True):
+            st.markdown("**What is the DPDP Act, 2023?**")
+            st.write(
+                "India's law for digital personal data. Companies need a valid reason (such as consent) to use your data; you can ask to see, correct, or erase it, withdraw consent, and complain. "
+                "Its rules were notified in November 2025; most main duties apply from **13 May 2027** (status as of December 2026)."
+            )
+    st.warning("**Please note:** TrustLens can miss things or be wrong. It is a reading aid, not legal advice, and a flag does not prove a company broke the law.")
